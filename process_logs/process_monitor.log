@@ -1,0 +1,1184 @@
+[2025-09-20 15:19:20.271501] Process Monitor started.
+[2025-09-20 15:19:20.383665] Suspicious process detected: PID=0, Name=System Idle Process, CPU=0.0%, MEM=5.110615438198222e-05%
+[2025-09-20 15:19:21.051806] Suspicious process detected: PID=784, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.024479847948969482%
+[2025-09-20 15:19:21.548691] Suspicious process detected: PID=1164, Name=Code.exe, CPU=0.0%, MEM=1.0586639880227617%
+[2025-09-20 15:19:23.037289] Suspicious process detected: PID=1784, Name=StartMenuExperienceHost.exe, CPU=0.0%, MEM=0.8174173862626146%
+[2025-09-20 15:19:23.990520] Suspicious process detected: PID=1984, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.09521076561363287%
+[2025-09-20 15:19:25.340616] Suspicious process detected: PID=2452, Name=PhoneExperienceHost.exe, CPU=0.0%, MEM=1.0705972750709545%
+[2025-09-20 15:19:25.904352] Suspicious process detected: PID=2656, Name=chrome.exe, CPU=0.0%, MEM=0.41286106817484336%
+[2025-09-20 15:19:27.966505] Suspicious process detected: PID=3332, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.2457439433457615%
+[2025-09-20 15:19:28.484953] Suspicious process detected: PID=3540, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.24444073640902095%
+[2025-09-20 15:19:29.342069] Suspicious process detected: PID=3816, Name=chrome.exe, CPU=0.0%, MEM=0.3484162074991638%
+[2025-09-20 15:19:29.737939] Suspicious process detected: PID=4008, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.12219481512731947%
+[2025-09-20 15:19:35.220756] Suspicious process detected: PID=5980, Name=python.exe, CPU=0.0%, MEM=0.025476417959418136%
+[2025-09-20 15:19:35.482555] Suspicious process detected: PID=6164, Name=chrome.exe, CPU=0.0%, MEM=1.569163364144382%
+[2025-09-20 15:19:36.385922] Suspicious process detected: PID=7120, Name=chrome.exe, CPU=0.0%, MEM=0.34951498981837636%
+[2025-09-20 15:19:37.424639] Suspicious process detected: PID=7876, Name=Code.exe, CPU=0.0%, MEM=0.709838931288542%
+[2025-09-20 15:19:38.419181] Suspicious process detected: PID=8196, Name=msedge.exe, CPU=0.0%, MEM=0.8525017612458453%
+[2025-09-20 15:19:39.535172] Suspicious process detected: PID=8524, Name=LockApp.exe, CPU=0.0%, MEM=0.6824715856169905%
+[2025-09-20 15:19:40.446688] Suspicious process detected: PID=8884, Name=SearchHost.exe, CPU=0.0%, MEM=0.7975626452852145%
+[2025-09-20 15:19:43.042590] Suspicious process detected: PID=10476, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.039275079642553334%
+[2025-09-20 15:19:43.828331] Suspicious process detected: PID=10752, Name=powershell.exe, CPU=0.0%, MEM=0.28867311302662657%
+[2025-09-20 15:19:44.583910] Suspicious process detected: PID=10860, Name=msedge.exe, CPU=0.0%, MEM=0.2790396029256229%
+[2025-09-20 15:19:44.985085] Suspicious process detected: PID=11132, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.2534865257346318%
+[2025-09-20 15:19:45.222921] Suspicious process detected: PID=11240, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.2773530998310175%
+[2025-09-20 15:19:45.595637] Suspicious process detected: PID=11656, Name=VirtualCameraDataCenter.exe, CPU=0.0%, MEM=0.0456889020174921%
+[2025-09-20 15:19:45.850420] Suspicious process detected: PID=11824, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.37386707238139094%
+[2025-09-20 15:19:46.111071] Suspicious process detected: PID=12020, Name=MicrosoftStartFeedProvider.exe, CPU=0.0%, MEM=0.31570826869469515%
+[2025-09-20 15:19:46.540228] Suspicious process detected: PID=12424, Name=LenovoVantage-(GenericMessagingAddin).exe, CPU=0.0%, MEM=0.053993652104564215%
+[2025-09-20 15:19:46.801824] Suspicious process detected: PID=12464, Name=chrome.exe, CPU=0.0%, MEM=2.613108779705133%
+[2025-09-20 15:19:48.900600] Suspicious process detected: PID=13588, Name=WebViewHost.exe, CPU=0.0%, MEM=0.7132630436321348%
+[2025-09-20 15:19:49.425432] Suspicious process detected: PID=13828, Name=chrome.exe, CPU=0.0%, MEM=4.41598058783832%
+[2025-09-20 15:19:49.915508] Suspicious process detected: PID=13908, Name=explorer.exe, CPU=0.0%, MEM=1.512001130468135%
+[2025-09-20 15:19:50.184321] Suspicious process detected: PID=13916, Name=SenaryAudioApp.exe, CPU=0.0%, MEM=0.43210253529965964%
+[2025-09-20 15:19:50.645381] Suspicious process detected: PID=14572, Name=chrome.exe, CPU=0.0%, MEM=0.1328504483159628%
+[2025-09-20 15:19:50.903958] Suspicious process detected: PID=14628, Name=msedge.exe, CPU=0.0%, MEM=0.5372023417862061%
+[2025-09-20 15:19:51.579853] Suspicious process detected: PID=15076, Name=chrome.exe, CPU=0.0%, MEM=0.33875714432096915%
+[2025-09-20 15:19:52.217816] Suspicious process detected: PID=15324, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.05100394207321825%
+[2025-09-20 15:19:53.125779] Suspicious process detected: PID=16088, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.6481793560266804%
+[2025-09-20 15:19:54.002363] Suspicious process detected: PID=16448, Name=SystemSettings.exe, CPU=0.0%, MEM=0.01801491941964873%
+[2025-09-20 15:19:54.244890] Suspicious process detected: PID=16508, Name=Code.exe, CPU=0.0%, MEM=1.193022067892993%
+[2025-09-20 15:19:54.742360] Suspicious process detected: PID=16624, Name=chrome.exe, CPU=0.0%, MEM=0.5089661914901609%
+[2025-09-20 15:19:55.219129] Suspicious process detected: PID=17048, Name=CrossDeviceService.exe, CPU=0.0%, MEM=0.465602619497049%
+[2025-09-20 15:19:55.914278] Suspicious process detected: PID=17580, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.24451739564059394%
+[2025-09-20 15:19:56.549736] Suspicious process detected: PID=17648, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.6796607471259816%
+[2025-09-20 15:19:56.903042] Suspicious process detected: PID=17752, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.032171324183457806%
+[2025-09-20 15:19:57.157661] Suspicious process detected: PID=17960, Name=WidgetBoard.exe, CPU=0.0%, MEM=0.6400023713255633%
+[2025-09-20 15:19:58.786092] Suspicious process detected: PID=18652, Name=msedge.exe, CPU=0.0%, MEM=0.12038054664675912%
+[2025-09-20 15:19:59.000161] Suspicious process detected: PID=18724, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.1212493512712528%
+[2025-09-20 15:19:59.440089] Suspicious process detected: PID=19124, Name=Code.exe, CPU=0.0%, MEM=0.2901040853493221%
+[2025-09-20 15:19:59.873126] Suspicious process detected: PID=19252, Name=python.exe, CPU=0.0%, MEM=0.26483209200743185%
+[2025-09-20 15:20:01.353930] Suspicious process detected: PID=20172, Name=Code.exe, CPU=0.0%, MEM=2.6626050902240825%
+[2025-09-20 15:20:01.809793] Suspicious process detected: PID=20304, Name=Code.exe, CPU=0.0%, MEM=2.1624291572876224%
+[2025-09-20 15:20:02.260869] Suspicious process detected: PID=20408, Name=SDXHelper.exe, CPU=0.0%, MEM=0.20930525527140817%
+[2025-09-20 15:20:07.384746] Suspicious process detected: PID=0, Name=System Idle Process, CPU=1253.6%, MEM=5.110615438198222e-05%
+[2025-09-20 15:20:08.156723] Suspicious process detected: PID=784, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.024479847948969482%
+[2025-09-20 15:20:08.726090] Suspicious process detected: PID=1164, Name=Code.exe, CPU=0.0%, MEM=1.0586639880227617%
+[2025-09-20 15:20:10.330694] Suspicious process detected: PID=1784, Name=StartMenuExperienceHost.exe, CPU=0.0%, MEM=0.8195382916694669%
+[2025-09-20 15:20:11.448381] Suspicious process detected: PID=1984, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.10566197418474822%
+[2025-09-20 15:20:12.904214] Suspicious process detected: PID=2452, Name=PhoneExperienceHost.exe, CPU=0.2%, MEM=1.0681441796606195%
+[2025-09-20 15:20:13.569561] Suspicious process detected: PID=2656, Name=chrome.exe, CPU=0.0%, MEM=0.4129888335607983%
+[2025-09-20 15:20:15.837511] Suspicious process detected: PID=3332, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.2457694964229525%
+[2025-09-20 15:20:16.350468] Suspicious process detected: PID=3540, Name=msedgewebview2.exe, CPU=0.1%, MEM=0.25113564263306065%
+[2025-09-20 15:20:17.197907] Suspicious process detected: PID=3816, Name=chrome.exe, CPU=0.0%, MEM=0.3484162074991638%
+[2025-09-20 15:20:17.587641] Suspicious process detected: PID=4008, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.12219481512731947%
+[2025-09-20 15:20:22.993671] Suspicious process detected: PID=5980, Name=python.exe, CPU=0.0%, MEM=0.02539975872784516%
+[2025-09-20 15:20:23.250792] Suspicious process detected: PID=6164, Name=chrome.exe, CPU=6.5%, MEM=1.5832175565994273%
+[2025-09-20 15:20:24.085338] Suspicious process detected: PID=7120, Name=chrome.exe, CPU=0.0%, MEM=0.34961720212714037%
+[2025-09-20 15:20:25.075620] Suspicious process detected: PID=7876, Name=Code.exe, CPU=2.3%, MEM=0.7121387082357312%
+[2025-09-20 15:20:26.038231] Suspicious process detected: PID=8196, Name=msedge.exe, CPU=0.6%, MEM=0.8653805121501049%
+[2025-09-20 15:20:26.840034] Suspicious process detected: PID=8524, Name=LockApp.exe, CPU=0.0%, MEM=0.6824715856169905%
+[2025-09-20 15:20:27.482462] Suspicious process detected: PID=8884, Name=SearchHost.exe, CPU=0.0%, MEM=0.7993769137657749%
+[2025-09-20 15:20:29.325726] Suspicious process detected: PID=10476, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.039275079642553334%
+[2025-09-20 15:20:29.918707] Suspicious process detected: PID=10752, Name=powershell.exe, CPU=0.0%, MEM=0.28872421918100855%
+[2025-09-20 15:20:30.432973] Suspicious process detected: PID=10860, Name=msedge.exe, CPU=0.0%, MEM=0.2834091791252824%
+[2025-09-20 15:20:30.717538] Suspicious process detected: PID=11132, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.2535376318890138%
+[2025-09-20 15:20:30.888871] Suspicious process detected: PID=11240, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.2777108429116914%
+[2025-09-20 15:20:31.182765] Suspicious process detected: PID=11656, Name=VirtualCameraDataCenter.exe, CPU=0.0%, MEM=0.048959695897938964%
+[2025-09-20 15:20:31.361048] Suspicious process detected: PID=11824, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.3741737093076828%
+[2025-09-20 15:20:31.542401] Suspicious process detected: PID=12020, Name=MicrosoftStartFeedProvider.exe, CPU=0.0%, MEM=0.2802405975535995%
+[2025-09-20 15:20:31.854239] Suspicious process detected: PID=12424, Name=LenovoVantage-(GenericMessagingAddin).exe, CPU=0.0%, MEM=0.05527130596411377%
+[2025-09-20 15:20:32.037721] Suspicious process detected: PID=12464, Name=chrome.exe, CPU=0.1%, MEM=2.6150763666488395%
+[2025-09-20 15:20:33.619674] Suspicious process detected: PID=13588, Name=WebViewHost.exe, CPU=0.0%, MEM=0.7160483290459528%
+[2025-09-20 15:20:33.988868] Suspicious process detected: PID=13828, Name=chrome.exe, CPU=7.7%, MEM=4.251163239956427%
+[2025-09-20 15:20:34.284146] Suspicious process detected: PID=13908, Name=explorer.exe, CPU=0.2%, MEM=1.5122311081628539%
+[2025-09-20 15:20:34.460700] Suspicious process detected: PID=13916, Name=SenaryAudioApp.exe, CPU=0.0%, MEM=0.4326135968434795%
+[2025-09-20 15:20:34.802599] Suspicious process detected: PID=14572, Name=chrome.exe, CPU=0.0%, MEM=0.1328504483159628%
+[2025-09-20 15:20:34.987224] Suspicious process detected: PID=14628, Name=msedge.exe, CPU=0.0%, MEM=0.5372023417862061%
+[2025-09-20 15:20:35.491881] Suspicious process detected: PID=15076, Name=chrome.exe, CPU=0.5%, MEM=0.33985592664018177%
+[2025-09-20 15:20:35.966164] Suspicious process detected: PID=15324, Name=msedgewebview2.exe, CPU=0.1%, MEM=0.0629372291214111%
+[2025-09-20 15:20:36.703441] Suspicious process detected: PID=16088, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.6502236022019597%
+[2025-09-20 15:20:37.352493] Suspicious process detected: PID=16448, Name=SystemSettings.exe, CPU=0.0%, MEM=0.01801491941964873%
+[2025-09-20 15:20:37.531470] Suspicious process detected: PID=16508, Name=Code.exe, CPU=0.6%, MEM=1.192996514815802%
+[2025-09-20 15:20:37.882857] Suspicious process detected: PID=16624, Name=chrome.exe, CPU=0.0%, MEM=0.509017297644543%
+[2025-09-20 15:20:38.233271] Suspicious process detected: PID=17048, Name=CrossDeviceService.exe, CPU=0.0%, MEM=0.4662925525812058%
+[2025-09-20 15:20:38.791668] Suspicious process detected: PID=17580, Name=msedgewebview2.exe, CPU=0.2%, MEM=0.24893807799463538%
+[2025-09-20 15:20:39.206688] Suspicious process detected: PID=17648, Name=msedgewebview2.exe, CPU=0.1%, MEM=0.6830082002380014%
+[2025-09-20 15:20:39.484911] Suspicious process detected: PID=17752, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.032171324183457806%
+[2025-09-20 15:20:39.696244] Suspicious process detected: PID=17960, Name=WidgetBoard.exe, CPU=0.0%, MEM=0.6400023713255633%
+[2025-09-20 15:20:41.000919] Suspicious process detected: PID=18652, Name=msedge.exe, CPU=0.0%, MEM=0.12038054664675912%
+[2025-09-20 15:20:41.169471] Suspicious process detected: PID=18724, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.1212493512712528%
+[2025-09-20 15:20:41.523553] Suspicious process detected: PID=19124, Name=Code.exe, CPU=0.1%, MEM=0.2951380415559473%
+[2025-09-20 15:20:41.908223] Suspicious process detected: PID=19252, Name=python.exe, CPU=25.5%, MEM=0.26672301971956525%
+[2025-09-20 15:20:42.926560] Suspicious process detected: PID=20172, Name=Code.exe, CPU=0.5%, MEM=2.5682375761577525%
+[2025-09-20 15:20:43.275683] Suspicious process detected: PID=20304, Name=Code.exe, CPU=11.5%, MEM=2.1683319181187417%
+[2025-09-20 15:20:43.627062] Suspicious process detected: PID=20408, Name=SDXHelper.exe, CPU=0.4%, MEM=0.20897306526792528%
+[2025-09-20 15:24:11.620934] Process Monitor started.
+[2025-09-20 15:24:11.733313] Suspicious process detected: PID=0, Name=System Idle Process, CPU=0.0%, MEM=5.110615438198222e-05%
+[2025-09-20 15:24:12.403877] Suspicious process detected: PID=784, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.024479847948969482%
+[2025-09-20 15:24:12.903245] Suspicious process detected: PID=1164, Name=Code.exe, CPU=0.0%, MEM=1.0585873287911887%
+[2025-09-20 15:24:14.346307] Suspicious process detected: PID=1784, Name=StartMenuExperienceHost.exe, CPU=0.0%, MEM=0.8194360793607028%
+[2025-09-20 15:24:15.312796] Suspicious process detected: PID=1984, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.1052020187953104%
+[2025-09-20 15:24:16.671679] Suspicious process detected: PID=2452, Name=PhoneExperienceHost.exe, CPU=0.0%, MEM=1.0680675204290464%
+[2025-09-20 15:24:17.226265] Suspicious process detected: PID=2656, Name=chrome.exe, CPU=0.0%, MEM=0.41835497977090647%
+[2025-09-20 15:24:19.369181] Suspicious process detected: PID=3332, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.2457439433457615%
+[2025-09-20 15:24:19.593756] Suspicious process detected: PID=3396, Name=python.exe, CPU=0.0%, MEM=0.25292435803643%
+[2025-09-20 15:24:20.083848] Suspicious process detected: PID=3540, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.2504201564717129%
+[2025-09-20 15:24:21.085854] Suspicious process detected: PID=3816, Name=chrome.exe, CPU=0.0%, MEM=0.4342489937837029%
+[2025-09-20 15:24:21.560596] Suspicious process detected: PID=4008, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.12222036820451047%
+[2025-09-20 15:24:28.059081] Suspicious process detected: PID=6164, Name=chrome.exe, CPU=0.0%, MEM=1.614775606930301%
+[2025-09-20 15:24:29.167251] Suspicious process detected: PID=7120, Name=chrome.exe, CPU=0.0%, MEM=0.3828617555526198%
+[2025-09-20 15:24:30.434974] Suspicious process detected: PID=7876, Name=Code.exe, CPU=0.0%, MEM=0.721567793719207%
+[2025-09-20 15:24:31.712890] Suspicious process detected: PID=8196, Name=msedge.exe, CPU=0.0%, MEM=0.8611387013364005%
+[2025-09-20 15:24:32.834187] Suspicious process detected: PID=8524, Name=LockApp.exe, CPU=0.0%, MEM=0.6824715856169905%
+[2025-09-20 15:24:33.674566] Suspicious process detected: PID=8884, Name=SearchHost.exe, CPU=0.0%, MEM=0.7976137514395965%
+[2025-09-20 15:24:35.912339] Suspicious process detected: PID=10476, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.039275079642553334%
+[2025-09-20 15:24:36.422726] Suspicious process detected: PID=10752, Name=powershell.exe, CPU=0.0%, MEM=0.28903085610730045%
+[2025-09-20 15:24:37.131602] Suspicious process detected: PID=10860, Name=msedge.exe, CPU=0.0%, MEM=0.28013838524483553%
+[2025-09-20 15:24:37.478810] Suspicious process detected: PID=11132, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.2535631849662048%
+[2025-09-20 15:24:37.692481] Suspicious process detected: PID=11240, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.28729324685831303%
+[2025-09-20 15:24:38.042352] Suspicious process detected: PID=11656, Name=VirtualCameraDataCenter.exe, CPU=0.0%, MEM=0.0485763997400741%
+[2025-09-20 15:24:38.301179] Suspicious process detected: PID=11824, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.3980402834040685%
+[2025-09-20 15:24:38.563766] Suspicious process detected: PID=12020, Name=MicrosoftStartFeedProvider.exe, CPU=0.0%, MEM=0.27978064216416165%
+[2025-09-20 15:24:38.975431] Suspicious process detected: PID=12424, Name=LenovoVantage-(GenericMessagingAddin).exe, CPU=0.0%, MEM=0.05491356288343989%
+[2025-09-20 15:24:39.237610] Suspicious process detected: PID=12464, Name=chrome.exe, CPU=0.0%, MEM=2.6022742749761525%
+[2025-09-20 15:24:40.856810] Suspicious process detected: PID=13260, Name=chrome.exe, CPU=0.0%, MEM=0.977277437169455%
+[2025-09-20 15:24:41.668615] Suspicious process detected: PID=13588, Name=WebViewHost.exe, CPU=0.0%, MEM=0.7143873790285384%
+[2025-09-20 15:24:42.251306] Suspicious process detected: PID=13828, Name=chrome.exe, CPU=0.0%, MEM=3.356933303657693%
+[2025-09-20 15:24:42.783908] Suspicious process detected: PID=13908, Name=explorer.exe, CPU=0.0%, MEM=1.5107745827629673%
+[2025-09-20 15:24:43.032187] Suspicious process detected: PID=13916, Name=SenaryAudioApp.exe, CPU=0.0%, MEM=0.4321280883768507%
+[2025-09-20 15:24:43.475996] Suspicious process detected: PID=14572, Name=chrome.exe, CPU=0.0%, MEM=0.13338706293697358%
+[2025-09-20 15:24:43.772222] Suspicious process detected: PID=14628, Name=msedge.exe, CPU=0.0%, MEM=0.4998437429329771%
+[2025-09-20 15:24:44.467303] Suspicious process detected: PID=15076, Name=chrome.exe, CPU=0.0%, MEM=0.3435355697556845%
+[2025-09-20 15:24:45.114670] Suspicious process detected: PID=15324, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.06273280450388317%
+[2025-09-20 15:24:46.061886] Suspicious process detected: PID=16088, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.655002027636675%
+[2025-09-20 15:24:46.788578] Suspicious process detected: PID=16448, Name=SystemSettings.exe, CPU=0.0%, MEM=0.01801491941964873%
+[2025-09-20 15:24:47.025626] Suspicious process detected: PID=16508, Name=Code.exe, CPU=0.0%, MEM=1.0722837781655599%
+[2025-09-20 15:24:47.532464] Suspicious process detected: PID=16624, Name=chrome.exe, CPU=0.0%, MEM=0.5089661914901609%
+[2025-09-20 15:24:48.086821] Suspicious process detected: PID=17048, Name=CrossDeviceService.exe, CPU=0.0%, MEM=0.4646316025637914%
+[2025-09-20 15:24:48.835016] Suspicious process detected: PID=17580, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.2503946033945219%
+[2025-09-20 15:24:49.539240] Suspicious process detected: PID=17648, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.6824460325397996%
+[2025-09-20 15:24:49.908118] Suspicious process detected: PID=17752, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.032171324183457806%
+[2025-09-20 15:24:50.217276] Suspicious process detected: PID=17960, Name=WidgetBoard.exe, CPU=0.0%, MEM=0.6397979467080355%
+[2025-09-20 15:24:50.319463] Suspicious process detected: PID=17988, Name=python.exe, CPU=0.0%, MEM=0.025425311805036155%
+[2025-09-20 15:24:52.073873] Suspicious process detected: PID=18652, Name=msedge.exe, CPU=0.0%, MEM=0.11915399894159154%
+[2025-09-20 15:24:52.332538] Suspicious process detected: PID=18724, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.12408574283945284%
+[2025-09-20 15:24:52.814218] Suspicious process detected: PID=19124, Name=Code.exe, CPU=0.0%, MEM=0.2946014269349365%
+[2025-09-20 15:24:54.426991] Suspicious process detected: PID=20172, Name=Code.exe, CPU=0.0%, MEM=1.9445636211572324%
+[2025-09-20 15:24:54.929639] Suspicious process detected: PID=20304, Name=Code.exe, CPU=0.0%, MEM=2.187343407548839%
+[2025-09-20 15:24:55.455506] Suspicious process detected: PID=20408, Name=SDXHelper.exe, CPU=0.0%, MEM=0.20910083065388027%
+[2025-09-20 15:25:00.580243] Suspicious process detected: PID=0, Name=System Idle Process, CPU=1247.3%, MEM=5.110615438198222e-05%
+[2025-09-20 15:25:01.392820] Suspicious process detected: PID=784, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.024479847948969482%
+[2025-09-20 15:25:01.989783] Suspicious process detected: PID=1164, Name=Code.exe, CPU=0.0%, MEM=1.0585873287911887%
+[2025-09-20 15:25:03.624191] Suspicious process detected: PID=1784, Name=StartMenuExperienceHost.exe, CPU=0.0%, MEM=0.8190016770484562%
+[2025-09-20 15:25:04.824624] Suspicious process detected: PID=1984, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.1052020187953104%
+[2025-09-20 15:25:06.377669] Suspicious process detected: PID=2452, Name=PhoneExperienceHost.exe, CPU=0.2%, MEM=1.0687319004360123%
+[2025-09-20 15:25:07.064679] Suspicious process detected: PID=2656, Name=chrome.exe, CPU=0.1%, MEM=0.42091028749000553%
+[2025-09-20 15:25:09.499625] Suspicious process detected: PID=3332, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.24592281488609843%
+[2025-09-20 15:25:09.728219] Suspicious process detected: PID=3396, Name=python.exe, CPU=36.7%, MEM=0.264397689695185%
+[2025-09-20 15:25:10.274329] Suspicious process detected: PID=3540, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.2507778995523867%
+[2025-09-20 15:25:11.314692] Suspicious process detected: PID=3816, Name=chrome.exe, CPU=0.0%, MEM=0.4289084006507858%
+[2025-09-20 15:25:11.806906] Suspicious process detected: PID=4008, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.12280808897990328%
+[2025-09-20 15:25:18.373257] Suspicious process detected: PID=6164, Name=chrome.exe, CPU=5.5%, MEM=1.6086939745588453%
+[2025-09-20 15:25:19.438550] Suspicious process detected: PID=7120, Name=chrome.exe, CPU=0.0%, MEM=0.3828617555526198%
+[2025-09-20 15:25:20.806689] Suspicious process detected: PID=7876, Name=Code.exe, CPU=0.1%, MEM=0.7211844975613421%
+[2025-09-20 15:25:22.209903] Suspicious process detected: PID=8196, Name=msedge.exe, CPU=0.0%, MEM=0.8626974390450508%
+[2025-09-20 15:25:23.308692] Suspicious process detected: PID=8524, Name=LockApp.exe, CPU=0.0%, MEM=0.6824715856169905%
+[2025-09-20 15:25:24.200602] Suspicious process detected: PID=8884, Name=SearchHost.exe, CPU=0.0%, MEM=0.7985592152956631%
+[2025-09-20 15:25:26.564687] Suspicious process detected: PID=10476, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.03930063271974432%
+[2025-09-20 15:25:27.048763] Suspicious process detected: PID=10752, Name=powershell.exe, CPU=0.0%, MEM=0.2891330684160644%
+[2025-09-20 15:25:27.737593] Suspicious process detected: PID=10860, Name=msedge.exe, CPU=0.0%, MEM=0.2801639383220265%
+[2025-09-20 15:25:28.078777] Suspicious process detected: PID=11132, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.2535376318890138%
+[2025-09-20 15:25:28.284678] Suspicious process detected: PID=11240, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.28729324685831303%
+[2025-09-20 15:25:28.644783] Suspicious process detected: PID=11656, Name=VirtualCameraDataCenter.exe, CPU=0.0%, MEM=0.0485763997400741%
+[2025-09-20 15:25:28.876079] Suspicious process detected: PID=11824, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.3980402834040685%
+[2025-09-20 15:25:29.134106] Suspicious process detected: PID=12020, Name=MicrosoftStartFeedProvider.exe, CPU=0.0%, MEM=0.2799084075501166%
+[2025-09-20 15:25:29.567415] Suspicious process detected: PID=12424, Name=LenovoVantage-(GenericMessagingAddin).exe, CPU=0.0%, MEM=0.05491356288343989%
+[2025-09-20 15:25:29.838421] Suspicious process detected: PID=12464, Name=chrome.exe, CPU=0.1%, MEM=2.6023764872849164%
+[2025-09-20 15:25:31.415487] Suspicious process detected: PID=13260, Name=chrome.exe, CPU=0.2%, MEM=0.5938535139186334%
+[2025-09-20 15:25:32.119338] Suspicious process detected: PID=13588, Name=WebViewHost.exe, CPU=0.0%, MEM=0.7143873790285384%
+[2025-09-20 15:25:32.620324] Suspicious process detected: PID=13828, Name=chrome.exe, CPU=55.0%, MEM=4.334466271599058%
+[2025-09-20 15:25:33.214585] Suspicious process detected: PID=13908, Name=explorer.exe, CPU=0.0%, MEM=1.5117711527734161%
+[2025-09-20 15:25:33.471873] Suspicious process detected: PID=13916, Name=SenaryAudioApp.exe, CPU=0.0%, MEM=0.43263914992067043%
+[2025-09-20 15:25:34.174360] Suspicious process detected: PID=14572, Name=chrome.exe, CPU=0.0%, MEM=0.13338706293697358%
+[2025-09-20 15:25:34.420083] Suspicious process detected: PID=14628, Name=msedge.exe, CPU=0.0%, MEM=0.4998437429329771%
+[2025-09-20 15:25:35.101026] Suspicious process detected: PID=15076, Name=chrome.exe, CPU=0.4%, MEM=0.3426156589768088%
+[2025-09-20 15:25:35.759301] Suspicious process detected: PID=15324, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.06273280450388317%
+[2025-09-20 15:25:36.714802] Suspicious process detected: PID=16088, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.655002027636675%
+[2025-09-20 15:25:37.386184] Suspicious process detected: PID=16448, Name=SystemSettings.exe, CPU=0.0%, MEM=0.01801491941964873%
+[2025-09-20 15:25:37.642509] Suspicious process detected: PID=16508, Name=Code.exe, CPU=0.6%, MEM=1.0700606604499436%
+[2025-09-20 15:25:38.177221] Suspicious process detected: PID=16624, Name=chrome.exe, CPU=0.0%, MEM=0.5089661914901609%
+[2025-09-20 15:25:38.702590] Suspicious process detected: PID=17048, Name=CrossDeviceService.exe, CPU=0.1%, MEM=0.46524487641637513%
+[2025-09-20 15:25:39.383391] Suspicious process detected: PID=17580, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.25001130723665704%
+[2025-09-20 15:25:40.019481] Suspicious process detected: PID=17648, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.6832381779327202%
+[2025-09-20 15:25:40.385679] Suspicious process detected: PID=17752, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.032120218029075824%
+[2025-09-20 15:25:40.708217] Suspicious process detected: PID=17960, Name=WidgetBoard.exe, CPU=0.0%, MEM=0.6391591197782607%
+[2025-09-20 15:25:40.810279] Suspicious process detected: PID=17988, Name=python.exe, CPU=0.0%, MEM=0.02394323332795867%
+[2025-09-20 15:25:42.485175] Suspicious process detected: PID=18652, Name=msedge.exe, CPU=0.0%, MEM=0.11905178663282757%
+[2025-09-20 15:25:42.699370] Suspicious process detected: PID=18724, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.12406018976226184%
+[2025-09-20 15:25:43.172028] Suspicious process detected: PID=19124, Name=Code.exe, CPU=0.0%, MEM=0.2948058515524644%
+[2025-09-20 15:25:44.838447] Suspicious process detected: PID=20172, Name=Code.exe, CPU=0.2%, MEM=1.8467464416701183%
+[2025-09-20 15:25:45.331190] Suspicious process detected: PID=20304, Name=Code.exe, CPU=1.7%, MEM=1.9422638442100433%
+[2025-09-20 15:25:45.820355] Suspicious process detected: PID=20408, Name=SDXHelper.exe, CPU=0.2%, MEM=0.20917748988545323%
+[2025-09-20 15:25:50.945706] Suspicious process detected: PID=0, Name=System Idle Process, CPU=1262.9%, MEM=5.110615438198222e-05%
+[2025-09-20 15:25:51.760167] Suspicious process detected: PID=784, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.024454294871778495%
+[2025-09-20 15:25:52.370965] Suspicious process detected: PID=1164, Name=Code.exe, CPU=0.0%, MEM=1.0454019409606374%
+[2025-09-20 15:25:54.068280] Suspicious process detected: PID=1784, Name=StartMenuExperienceHost.exe, CPU=0.0%, MEM=0.8194105262835119%
+[2025-09-20 15:25:55.283066] Suspicious process detected: PID=1984, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.10509980648654643%
+[2025-09-20 15:25:56.862004] Suspicious process detected: PID=2452, Name=PhoneExperienceHost.exe, CPU=0.1%, MEM=1.066662101183542%
+[2025-09-20 15:25:57.541096] Suspicious process detected: PID=2656, Name=chrome.exe, CPU=0.0%, MEM=0.4205780974865227%
+[2025-09-20 15:25:59.954167] Suspicious process detected: PID=3332, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.24584615565452547%
+[2025-09-20 15:26:00.177104] Suspicious process detected: PID=3396, Name=python.exe, CPU=36.9%, MEM=0.2606413873481093%
+[2025-09-20 15:26:00.655721] Suspicious process detected: PID=3540, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.25036905031733087%
+[2025-09-20 15:26:01.614617] Suspicious process detected: PID=3816, Name=chrome.exe, CPU=0.0%, MEM=0.4121455820134956%
+[2025-09-20 15:26:02.097750] Suspicious process detected: PID=4008, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.12222036820451047%
+[2025-09-20 15:26:08.572965] Suspicious process detected: PID=6164, Name=chrome.exe, CPU=4.7%, MEM=1.606291985302892%
+[2025-09-20 15:26:09.656565] Suspicious process detected: PID=7120, Name=chrome.exe, CPU=0.0%, MEM=0.38232514093160896%
+[2025-09-20 15:26:10.907840] Suspicious process detected: PID=7876, Name=Code.exe, CPU=0.2%, MEM=0.7234331683541493%
+[2025-09-20 15:26:12.297452] Suspicious process detected: PID=8196, Name=msedge.exe, CPU=0.0%, MEM=0.8610875951820184%
+[2025-09-20 15:26:13.438968] Suspicious process detected: PID=8524, Name=LockApp.exe, CPU=0.0%, MEM=0.6824460325397996%
+[2025-09-20 15:26:14.367647] Suspicious process detected: PID=8884, Name=SearchHost.exe, CPU=0.0%, MEM=0.7982270252921803%
+[2025-09-20 15:26:16.575564] Suspicious process detected: PID=10476, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.03924952656536234%
+[2025-09-20 15:26:17.103718] Suspicious process detected: PID=10752, Name=powershell.exe, CPU=0.0%, MEM=0.2888519845669635%
+[2025-09-20 15:26:17.841785] Suspicious process detected: PID=10860, Name=msedge.exe, CPU=0.0%, MEM=0.2800106198588806%
+[2025-09-20 15:26:18.209066] Suspicious process detected: PID=11132, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.2534865257346318%
+[2025-09-20 15:26:18.471938] Suspicious process detected: PID=11240, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.28721658762674007%
+[2025-09-20 15:26:18.872251] Suspicious process detected: PID=11656, Name=VirtualCameraDataCenter.exe, CPU=0.0%, MEM=0.04852529358569212%
+[2025-09-20 15:26:19.142926] Suspicious process detected: PID=11824, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.39801473032687756%
+[2025-09-20 15:26:19.426750] Suspicious process detected: PID=12020, Name=MicrosoftStartFeedProvider.exe, CPU=0.0%, MEM=0.27980619524135264%
+[2025-09-20 15:26:19.861858] Suspicious process detected: PID=12424, Name=LenovoVantage-(GenericMessagingAddin).exe, CPU=0.0%, MEM=0.054862456729057915%
+[2025-09-20 15:26:20.124726] Suspicious process detected: PID=12464, Name=chrome.exe, CPU=0.0%, MEM=2.5420967781913686%
+[2025-09-20 15:26:21.832085] Suspicious process detected: PID=13260, Name=chrome.exe, CPU=0.0%, MEM=0.5613244466545017%
+[2025-09-20 15:26:22.609538] Suspicious process detected: PID=13588, Name=WebViewHost.exe, CPU=0.0%, MEM=0.7139785297934826%
+[2025-09-20 15:26:23.136187] Suspicious process detected: PID=13828, Name=chrome.exe, CPU=54.9%, MEM=4.106200633051935%
+[2025-09-20 15:26:23.742111] Suspicious process detected: PID=13908, Name=explorer.exe, CPU=0.1%, MEM=1.4993523572585943%
+[2025-09-20 15:26:23.974031] Suspicious process detected: PID=13916, Name=SenaryAudioApp.exe, CPU=0.0%, MEM=0.43228140683999655%
+[2025-09-20 15:26:24.464111] Suspicious process detected: PID=14572, Name=chrome.exe, CPU=0.1%, MEM=0.13356593447731052%
+[2025-09-20 15:26:24.750759] Suspicious process detected: PID=14628, Name=msedge.exe, CPU=0.0%, MEM=0.4988982790769104%
+[2025-09-20 15:26:25.411689] Suspicious process detected: PID=15076, Name=chrome.exe, CPU=0.9%, MEM=0.34121023973130427%
+[2025-09-20 15:26:26.054761] Suspicious process detected: PID=15324, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.0626561452723102%
+[2025-09-20 15:26:27.035741] Suspicious process detected: PID=16088, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.6548742622507202%
+[2025-09-20 15:26:27.757309] Suspicious process detected: PID=16448, Name=SystemSettings.exe, CPU=0.0%, MEM=0.01801491941964873%
+[2025-09-20 15:26:27.983339] Suspicious process detected: PID=16508, Name=Code.exe, CPU=1.2%, MEM=0.9994319550940443%
+[2025-09-20 15:26:28.470689] Suspicious process detected: PID=16624, Name=chrome.exe, CPU=0.0%, MEM=0.4968284798244401%
+[2025-09-20 15:26:29.005959] Suspicious process detected: PID=17048, Name=CrossDeviceService.exe, CPU=0.1%, MEM=0.46524487641637513%
+[2025-09-20 15:26:29.739615] Suspicious process detected: PID=17580, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.25001130723665704%
+[2025-09-20 15:26:30.399057] Suspicious process detected: PID=17648, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.6838258987081131%
+[2025-09-20 15:26:30.760295] Suspicious process detected: PID=17752, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.032120218029075824%
+[2025-09-20 15:26:31.090989] Suspicious process detected: PID=17960, Name=WidgetBoard.exe, CPU=0.0%, MEM=0.6391591197782607%
+[2025-09-20 15:26:31.193897] Suspicious process detected: PID=17988, Name=python.exe, CPU=0.0%, MEM=0.02394323332795867%
+[2025-09-20 15:26:33.043016] Suspicious process detected: PID=18652, Name=msedge.exe, CPU=0.0%, MEM=0.11907733971001856%
+[2025-09-20 15:26:33.289012] Suspicious process detected: PID=18724, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.12406018976226184%
+[2025-09-20 15:26:33.799599] Suspicious process detected: PID=19124, Name=Code.exe, CPU=0.0%, MEM=0.2946014269349365%
+[2025-09-20 15:26:35.495633] Suspicious process detected: PID=20172, Name=Code.exe, CPU=0.2%, MEM=1.8470530785964105%
+[2025-09-20 15:26:36.028476] Suspicious process detected: PID=20304, Name=Code.exe, CPU=1.6%, MEM=1.9525106281636304%
+[2025-09-20 15:26:36.568800] Suspicious process detected: PID=20408, Name=SDXHelper.exe, CPU=0.2%, MEM=0.20915193680826222%
+[2025-09-20 15:26:41.696360] Suspicious process detected: PID=0, Name=System Idle Process, CPU=1254.1%, MEM=5.110615438198222e-05%
+[2025-09-20 15:26:42.526865] Suspicious process detected: PID=784, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.024454294871778495%
+[2025-09-20 15:26:43.120747] Suspicious process detected: PID=1164, Name=Code.exe, CPU=0.0%, MEM=1.0454019409606374%
+[2025-09-20 15:26:44.740818] Suspicious process detected: PID=1784, Name=StartMenuExperienceHost.exe, CPU=0.0%, MEM=0.8194105262835119%
+[2025-09-20 15:26:45.961697] Suspicious process detected: PID=1984, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.10512535956373743%
+[2025-09-20 15:26:47.489003] Suspicious process detected: PID=2452, Name=PhoneExperienceHost.exe, CPU=0.3%, MEM=1.1070104100681168%
+[2025-09-20 15:26:48.180467] Suspicious process detected: PID=2656, Name=chrome.exe, CPU=0.0%, MEM=0.4205780974865227%
+[2025-09-20 15:26:50.642703] Suspicious process detected: PID=3332, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.24587170873171643%
+[2025-09-20 15:26:50.870778] Suspicious process detected: PID=3396, Name=python.exe, CPU=36.3%, MEM=0.2609991304287832%
+[2025-09-20 15:26:51.394185] Suspicious process detected: PID=3540, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.2503946033945219%
+[2025-09-20 15:26:52.404393] Suspicious process detected: PID=3816, Name=chrome.exe, CPU=0.0%, MEM=0.4121455820134956%
+[2025-09-20 15:26:52.872170] Suspicious process detected: PID=4008, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.12222036820451047%
+[2025-09-20 15:26:59.640527] Suspicious process detected: PID=6164, Name=chrome.exe, CPU=6.7%, MEM=1.6648340851474528%
+[2025-09-20 15:27:00.729002] Suspicious process detected: PID=7120, Name=chrome.exe, CPU=0.0%, MEM=0.38232514093160896%
+[2025-09-20 15:27:02.136573] Suspicious process detected: PID=7876, Name=Code.exe, CPU=0.2%, MEM=0.7185269775334789%
+[2025-09-20 15:27:03.556115] Suspicious process detected: PID=8196, Name=msedge.exe, CPU=0.0%, MEM=0.8613175728767374%
+[2025-09-20 15:27:04.392525] Suspicious process detected: PID=8364, Name=chrome.exe, CPU=0.0%, MEM=0.5959744193254856%
+[2025-09-20 15:27:04.920721] Suspicious process detected: PID=8524, Name=LockApp.exe, CPU=0.0%, MEM=0.6824460325397996%
+[2025-09-20 15:27:06.074676] Suspicious process detected: PID=8884, Name=SearchHost.exe, CPU=0.0%, MEM=0.798686980681618%
+[2025-09-20 15:27:08.308936] Suspicious process detected: PID=10476, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.039275079642553334%
+[2025-09-20 15:27:08.797040] Suspicious process detected: PID=10752, Name=powershell.exe, CPU=0.0%, MEM=0.2889541968757275%
+[2025-09-20 15:27:09.592151] Suspicious process detected: PID=10860, Name=msedge.exe, CPU=0.0%, MEM=0.2799850667816896%
+[2025-09-20 15:27:09.952732] Suspicious process detected: PID=11132, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.2534865257346318%
+[2025-09-20 15:27:10.162632] Suspicious process detected: PID=11240, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.28721658762674007%
+[2025-09-20 15:27:10.578780] Suspicious process detected: PID=11656, Name=VirtualCameraDataCenter.exe, CPU=0.0%, MEM=0.04852529358569212%
+[2025-09-20 15:27:10.838102] Suspicious process detected: PID=11824, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.39801473032687756%
+[2025-09-20 15:27:11.122959] Suspicious process detected: PID=12020, Name=MicrosoftStartFeedProvider.exe, CPU=0.0%, MEM=0.2797039829325887%
+[2025-09-20 15:27:11.585210] Suspicious process detected: PID=12424, Name=LenovoVantage-(GenericMessagingAddin).exe, CPU=0.0%, MEM=0.054862456729057915%
+[2025-09-20 15:27:11.847162] Suspicious process detected: PID=12464, Name=chrome.exe, CPU=0.1%, MEM=2.5461597174647363%
+[2025-09-20 15:27:13.192995] Suspicious process detected: PID=13260, Name=chrome.exe, CPU=0.0%, MEM=0.5613499997316928%
+[2025-09-20 15:27:13.748844] Suspicious process detected: PID=13588, Name=WebViewHost.exe, CPU=0.0%, MEM=0.7139785297934826%
+[2025-09-20 15:27:14.037229] Suspicious process detected: PID=13828, Name=chrome.exe, CPU=70.7%, MEM=3.7999981090722876%
+[2025-09-20 15:27:14.347381] Suspicious process detected: PID=13908, Name=explorer.exe, CPU=0.3%, MEM=1.508653677356115%
+[2025-09-20 15:27:14.527722] Suspicious process detected: PID=13916, Name=SenaryAudioApp.exe, CPU=0.0%, MEM=0.43304799915572634%
+[2025-09-20 15:27:14.928876] Suspicious process detected: PID=14188, Name=chrome.exe, CPU=0.0%, MEM=0.3827595432438558%
+[2025-09-20 15:27:15.098535] Suspicious process detected: PID=14572, Name=chrome.exe, CPU=0.0%, MEM=0.1336170406316925%
+[2025-09-20 15:27:15.292598] Suspicious process detected: PID=14628, Name=msedge.exe, CPU=0.0%, MEM=0.4988982790769104%
+[2025-09-20 15:27:15.804575] Suspicious process detected: PID=15076, Name=chrome.exe, CPU=0.4%, MEM=0.3427434243627638%
+[2025-09-20 15:40:32.540134] Process Monitor started.
+[2025-09-20 15:40:32.651783] Suspicious process detected: PID=0, Name=System Idle Process, CPU=0.0%, MEM=5.110615438198222e-05%
+[2025-09-20 15:40:33.329533] Suspicious process detected: PID=784, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.019394785587962253%
+[2025-09-20 15:40:33.834630] Suspicious process detected: PID=1164, Name=Code.exe, CPU=0.0%, MEM=0.9594158362129522%
+[2025-09-20 15:40:35.284120] Suspicious process detected: PID=1784, Name=StartMenuExperienceHost.exe, CPU=0.0%, MEM=0.8065317753792524%
+[2025-09-20 15:40:36.407962] Suspicious process detected: PID=1984, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.09288543558925268%
+[2025-09-20 15:40:37.749210] Suspicious process detected: PID=2452, Name=PhoneExperienceHost.exe, CPU=0.0%, MEM=1.0977857492021692%
+[2025-09-20 15:40:38.482710] Suspicious process detected: PID=2656, Name=chrome.exe, CPU=0.0%, MEM=0.41600409666933524%
+[2025-09-20 15:40:40.360338] Suspicious process detected: PID=3332, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.24216651253902277%
+[2025-09-20 15:40:41.043236] Suspicious process detected: PID=3540, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.2493980333840732%
+[2025-09-20 15:40:41.903984] Suspicious process detected: PID=3816, Name=chrome.exe, CPU=0.0%, MEM=0.40253762498968293%
+[2025-09-20 15:40:42.297199] Suspicious process detected: PID=4008, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.11940952971350145%
+[2025-09-20 15:40:46.682925] Suspicious process detected: PID=5272, Name=python.exe, CPU=0.0%, MEM=0.025501971036609124%
+[2025-09-20 15:40:48.019724] Suspicious process detected: PID=6164, Name=chrome.exe, CPU=0.0%, MEM=1.6241024801050128%
+[2025-09-20 15:40:48.695210] Suspicious process detected: PID=7120, Name=chrome.exe, CPU=0.0%, MEM=0.3799742578300378%
+[2025-09-20 15:40:49.702437] Suspicious process detected: PID=7876, Name=Code.exe, CPU=0.0%, MEM=0.7862426320896055%
+[2025-09-20 15:40:51.272495] Suspicious process detected: PID=8524, Name=LockApp.exe, CPU=0.0%, MEM=0.6824460325397996%
+[2025-09-20 15:40:51.909976] Suspicious process detected: PID=8868, Name=msedge.exe, CPU=0.0%, MEM=0.9027135579261429%
+[2025-09-20 15:40:52.101344] Suspicious process detected: PID=8884, Name=SearchHost.exe, CPU=0.0%, MEM=0.7862426320896055%
+[2025-09-20 15:40:53.666317] Suspicious process detected: PID=10352, Name=msedge.exe, CPU=0.0%, MEM=0.293221560766623%
+[2025-09-20 15:40:54.119434] Suspicious process detected: PID=10476, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.026881837204922647%
+[2025-09-20 15:40:54.530345] Suspicious process detected: PID=10752, Name=powershell.exe, CPU=0.0%, MEM=0.28402245297786616%
+[2025-09-20 15:40:55.165506] Suspicious process detected: PID=11132, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.24993464800508405%
+[2025-09-20 15:40:55.335110] Suspicious process detected: PID=11240, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.2858622745356176%
+[2025-09-20 15:40:55.621092] Suspicious process detected: PID=11656, Name=VirtualCameraDataCenter.exe, CPU=0.0%, MEM=0.04604664509816598%
+[2025-09-20 15:40:55.960006] Suspicious process detected: PID=11824, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.3933385172009261%
+[2025-09-20 15:40:56.136404] Suspicious process detected: PID=12020, Name=MicrosoftStartFeedProvider.exe, CPU=0.0%, MEM=0.258673800404403%
+[2025-09-20 15:40:56.445993] Suspicious process detected: PID=12424, Name=LenovoVantage-(GenericMessagingAddin).exe, CPU=0.0%, MEM=0.05511798750096783%
+[2025-09-20 15:40:56.625291] Suspicious process detected: PID=12464, Name=chrome.exe, CPU=0.0%, MEM=2.569924079252358%
+[2025-09-20 15:40:58.186345] Suspicious process detected: PID=13588, Name=WebViewHost.exe, CPU=0.0%, MEM=0.7070536458747241%
+[2025-09-20 15:40:58.560528] Suspicious process detected: PID=13828, Name=chrome.exe, CPU=0.0%, MEM=4.433842188794823%
+[2025-09-20 15:40:58.862650] Suspicious process detected: PID=13908, Name=explorer.exe, CPU=0.0%, MEM=1.779158552499947%
+[2025-09-20 15:40:59.046854] Suspicious process detected: PID=13916, Name=SenaryAudioApp.exe, CPU=0.0%, MEM=0.4247688021458452%
+[2025-09-20 15:40:59.398830] Suspicious process detected: PID=14572, Name=chrome.exe, CPU=0.0%, MEM=0.1299373975161898%
+[2025-09-20 15:40:59.918179] Suspicious process detected: PID=15076, Name=chrome.exe, CPU=0.0%, MEM=0.34100581511377637%
+[2025-09-20 15:41:00.390168] Suspicious process detected: PID=15324, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.060024178321638116%
+[2025-09-20 15:41:01.312345] Suspicious process detected: PID=16088, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.6629490346430733%
+[2025-09-20 15:41:01.669434] Suspicious process detected: PID=16448, Name=SystemSettings.exe, CPU=0.0%, MEM=0.01801491941964873%
+[2025-09-20 15:41:01.841701] Suspicious process detected: PID=16508, Name=Code.exe, CPU=0.0%, MEM=1.002958279746401%
+[2025-09-20 15:41:02.377746] Suspicious process detected: PID=17048, Name=CrossDeviceService.exe, CPU=0.0%, MEM=0.4581922271116616%
+[2025-09-20 15:41:02.960303] Suspicious process detected: PID=17580, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.24996020108227504%
+[2025-09-20 15:41:03.369634] Suspicious process detected: PID=17648, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.6840558764028319%
+[2025-09-20 15:41:03.656281] Suspicious process detected: PID=17752, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.023866574096385696%
+[2025-09-20 15:41:03.849635] Suspicious process detected: PID=17960, Name=WidgetBoard.exe, CPU=0.0%, MEM=0.6303433081473687%
+[2025-09-20 15:41:04.693271] Suspicious process detected: PID=18392, Name=msedge.exe, CPU=0.0%, MEM=0.13062733060034656%
+[2025-09-20 15:41:05.322546] Suspicious process detected: PID=18724, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.12278253590271228%
+[2025-09-20 15:41:05.795020] Suspicious process detected: PID=19124, Name=Code.exe, CPU=0.0%, MEM=0.2939881530823527%
+[2025-09-20 15:41:06.726160] Suspicious process detected: PID=19784, Name=python.exe, CPU=0.0%, MEM=0.2595426050288967%
+[2025-09-20 15:41:07.064381] Suspicious process detected: PID=20172, Name=Code.exe, CPU=0.0%, MEM=2.482890298339842%
+[2025-09-20 15:41:07.411977] Suspicious process detected: PID=20304, Name=Code.exe, CPU=0.0%, MEM=2.190358670657376%
+[2025-09-20 15:41:07.764487] Suspicious process detected: PID=20408, Name=SDXHelper.exe, CPU=0.0%, MEM=0.2092541491170262%
+[2025-09-20 15:41:07.999478] Suspicious process detected: PID=20416, Name=msedge.exe, CPU=0.0%, MEM=1.2116758142424164%
+[2025-09-20 15:41:13.112285] Suspicious process detected: PID=0, Name=System Idle Process, CPU=1301.7%, MEM=5.110615438198222e-05%
+[2025-09-20 15:41:13.840306] Suspicious process detected: PID=784, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.019394785587962253%
+[2025-09-20 15:41:14.448050] Suspicious process detected: PID=1164, Name=Code.exe, CPU=0.0%, MEM=0.9594158362129522%
+[2025-09-20 15:41:16.164009] Suspicious process detected: PID=1784, Name=StartMenuExperienceHost.exe, CPU=0.0%, MEM=0.8065317753792524%
+[2025-09-20 15:41:17.679936] Suspicious process detected: PID=1984, Name=msedgewebview2.exe, CPU=0.1%, MEM=0.09600291100655359%
+[2025-09-20 15:41:19.298719] Suspicious process detected: PID=2452, Name=PhoneExperienceHost.exe, CPU=0.3%, MEM=1.1049661638928376%
+[2025-09-20 15:41:20.270227] Suspicious process detected: PID=2656, Name=chrome.exe, CPU=0.0%, MEM=0.41973484593921995%
+[2025-09-20 15:41:22.537412] Suspicious process detected: PID=3332, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.24216651253902277%
+[2025-09-20 15:41:23.408883] Suspicious process detected: PID=3540, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.24937248030688225%
+[2025-09-20 15:41:24.408059] Suspicious process detected: PID=3816, Name=chrome.exe, CPU=0.0%, MEM=0.40253762498968293%
+[2025-09-20 15:41:24.896183] Suspicious process detected: PID=4008, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.11940952971350145%
+[2025-09-20 15:41:29.806827] Suspicious process detected: PID=5272, Name=python.exe, CPU=0.0%, MEM=0.025425311805036155%
+[2025-09-20 15:41:31.402843] Suspicious process detected: PID=6164, Name=chrome.exe, CPU=4.6%, MEM=1.640737533356348%
+[2025-09-20 15:41:32.222495] Suspicious process detected: PID=7120, Name=chrome.exe, CPU=0.0%, MEM=0.37987204552127385%
+[2025-09-20 15:41:33.558426] Suspicious process detected: PID=7876, Name=Code.exe, CPU=0.5%, MEM=0.7853738274651116%
+[2025-09-20 15:41:34.805302] Suspicious process detected: PID=8224, Name=chrome.exe, CPU=0.0%, MEM=0.3741737093076828%
+[2025-09-20 15:41:35.905121] Suspicious process detected: PID=8524, Name=LockApp.exe, CPU=0.0%, MEM=0.6824460325397996%
+[2025-09-20 15:41:37.007927] Suspicious process detected: PID=8868, Name=msedge.exe, CPU=0.0%, MEM=0.9020236248419862%
+[2025-09-20 15:41:37.345599] Suspicious process detected: PID=8884, Name=SearchHost.exe, CPU=0.0%, MEM=0.7862426320896055%
+[2025-09-20 15:41:39.029346] Suspicious process detected: PID=10012, Name=chrome.exe, CPU=0.0%, MEM=0.4906701882214113%
+[2025-09-20 15:41:39.785728] Suspicious process detected: PID=10352, Name=msedge.exe, CPU=0.0%, MEM=0.2925316276824662%
+[2025-09-20 15:41:40.429737] Suspicious process detected: PID=10476, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.026881837204922647%
+[2025-09-20 15:41:40.914344] Suspicious process detected: PID=10752, Name=powershell.exe, CPU=0.0%, MEM=0.28415021836382115%
+[2025-09-20 15:41:41.731783] Suspicious process detected: PID=11132, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.24996020108227504%
+[2025-09-20 15:41:41.958523] Suspicious process detected: PID=11240, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.2858622745356176%
+[2025-09-20 15:41:42.318231] Suspicious process detected: PID=11656, Name=VirtualCameraDataCenter.exe, CPU=0.0%, MEM=0.04604664509816598%
+[2025-09-20 15:41:42.803081] Suspicious process detected: PID=11824, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.3933385172009261%
+[2025-09-20 15:41:43.099676] Suspicious process detected: PID=12020, Name=MicrosoftStartFeedProvider.exe, CPU=0.8%, MEM=0.3184424479541312%
+[2025-09-20 15:41:43.551879] Suspicious process detected: PID=12424, Name=LenovoVantage-(GenericMessagingAddin).exe, CPU=0.0%, MEM=0.05511798750096783%
+[2025-09-20 15:41:43.877511] Suspicious process detected: PID=12464, Name=chrome.exe, CPU=6.5%, MEM=2.51171416941128%
+[2025-09-20 15:41:46.174548] Suspicious process detected: PID=13588, Name=WebViewHost.exe, CPU=0.1%, MEM=0.7138252113303366%
+[2025-09-20 15:41:46.578537] Suspicious process detected: PID=13828, Name=chrome.exe, CPU=54.5%, MEM=7.431167037143697%
+[2025-09-20 15:41:47.261378] Suspicious process detected: PID=13908, Name=explorer.exe, CPU=1.0%, MEM=1.805222691234758%
+[2025-09-20 15:41:47.549053] Suspicious process detected: PID=13916, Name=SenaryAudioApp.exe, CPU=0.0%, MEM=0.42438550598798036%
+[2025-09-20 15:41:48.219252] Suspicious process detected: PID=14572, Name=chrome.exe, CPU=0.0%, MEM=0.12988629136180782%
+[2025-09-20 15:41:49.132764] Suspicious process detected: PID=15076, Name=chrome.exe, CPU=1.1%, MEM=0.3455287097765818%
+[2025-09-20 15:41:49.849447] Suspicious process detected: PID=15324, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.060024178321638116%
+[2025-09-20 15:41:51.244721] Suspicious process detected: PID=16088, Name=msedgewebview2.exe, CPU=0.1%, MEM=0.6630256938746464%
+[2025-09-20 15:41:51.772875] Suspicious process detected: PID=16448, Name=SystemSettings.exe, CPU=0.0%, MEM=0.01801491941964873%
+[2025-09-20 15:41:52.027046] Suspicious process detected: PID=16508, Name=Code.exe, CPU=0.4%, MEM=1.0026005366657271%
+[2025-09-20 15:41:52.929241] Suspicious process detected: PID=17048, Name=CrossDeviceService.exe, CPU=0.1%, MEM=0.4577833778766058%
+[2025-09-20 15:41:53.596057] Suspicious process detected: PID=17580, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.24973022338755613%
+[2025-09-20 15:41:54.242351] Suspicious process detected: PID=17648, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.6843369602519329%
+[2025-09-20 15:41:54.604238] Suspicious process detected: PID=17752, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.023841021019194705%
+[2025-09-20 15:41:54.917503] Suspicious process detected: PID=17960, Name=WidgetBoard.exe, CPU=0.1%, MEM=0.6389546951607327%
+[2025-09-20 15:41:56.052002] Suspicious process detected: PID=18392, Name=msedge.exe, CPU=0.0%, MEM=0.13060177752315555%
+[2025-09-20 15:41:56.529745] Suspicious process detected: PID=18488, Name=backgroundTaskHost.exe, CPU=0.0%, MEM=0.31928569950143393%
+[2025-09-20 15:41:57.117776] Suspicious process detected: PID=18724, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.12278253590271228%
+[2025-09-20 15:41:57.698764] Suspicious process detected: PID=19124, Name=Code.exe, CPU=0.0%, MEM=0.2939881530823527%
+[2025-09-20 15:41:58.884978] Suspicious process detected: PID=19784, Name=python.exe, CPU=37.8%, MEM=0.2634266727619273%
+[2025-09-20 15:41:59.431096] Suspicious process detected: PID=20172, Name=Code.exe, CPU=0.1%, MEM=2.4840657398906276%
+[2025-09-20 15:41:59.881373] Suspicious process detected: PID=20304, Name=Code.exe, CPU=3.0%, MEM=2.1504958702394297%
+[2025-09-20 15:42:00.395781] Suspicious process detected: PID=20408, Name=SDXHelper.exe, CPU=0.1%, MEM=0.20912638373107123%
+[2025-09-20 15:42:00.761219] Suspicious process detected: PID=20416, Name=msedge.exe, CPU=0.0%, MEM=1.2109347750038777%
+[2025-09-20 15:42:01.014265] Suspicious process detected: PID=20468, Name=chrome.exe, CPU=0.0%, MEM=0.6069622425176119%
+[2025-09-20 15:42:06.130632] Suspicious process detected: PID=0, Name=System Idle Process, CPU=1235.1%, MEM=5.110615438198222e-05%
+[2025-09-20 15:42:06.936795] Suspicious process detected: PID=784, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.019394785587962253%
+[2025-09-20 15:42:07.528034] Suspicious process detected: PID=1164, Name=Code.exe, CPU=0.0%, MEM=0.9594669423673341%
+[2025-09-20 15:42:09.181579] Suspicious process detected: PID=1784, Name=StartMenuExperienceHost.exe, CPU=0.0%, MEM=0.8065317753792524%
+[2025-09-20 15:42:10.645131] Suspicious process detected: PID=1984, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.09559406177149775%
+[2025-09-20 15:42:12.198638] Suspicious process detected: PID=2452, Name=PhoneExperienceHost.exe, CPU=0.1%, MEM=1.10373961618767%
+[2025-09-20 15:42:13.093296] Suspicious process detected: PID=2656, Name=chrome.exe, CPU=0.0%, MEM=0.42050143825494973%
+[2025-09-20 15:42:15.363683] Suspicious process detected: PID=3332, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.24216651253902277%
+[2025-09-20 15:42:16.175737] Suspicious process detected: PID=3540, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.24937248030688225%
+[2025-09-20 15:42:17.148290] Suspicious process detected: PID=3816, Name=chrome.exe, CPU=0.0%, MEM=0.40253762498968293%
+[2025-09-20 15:42:17.601021] Suspicious process detected: PID=4008, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.11940952971350145%
+[2025-09-20 15:42:22.220499] Suspicious process detected: PID=5272, Name=python.exe, CPU=0.0%, MEM=0.025425311805036155%
+[2025-09-20 15:42:23.543851] Suspicious process detected: PID=6164, Name=chrome.exe, CPU=6.2%, MEM=1.7143559487435935%
+[2025-09-20 15:42:24.246392] Suspicious process detected: PID=7120, Name=chrome.exe, CPU=0.0%, MEM=0.37987204552127385%
+[2025-09-20 15:42:25.414742] Suspicious process detected: PID=7876, Name=Code.exe, CPU=0.9%, MEM=0.7848116597669099%
+[2025-09-20 15:42:27.263055] Suspicious process detected: PID=8524, Name=LockApp.exe, CPU=0.0%, MEM=0.6824460325397996%
+[2025-09-20 15:42:28.098324] Suspicious process detected: PID=8868, Name=msedge.exe, CPU=0.0%, MEM=0.9020236248419862%
+[2025-09-20 15:42:28.387088] Suspicious process detected: PID=8884, Name=SearchHost.exe, CPU=0.0%, MEM=0.7857060174685947%
+[2025-09-20 15:42:29.966925] Suspicious process detected: PID=10012, Name=chrome.exe, CPU=0.2%, MEM=0.49215226669848877%
+[2025-09-20 15:42:30.442745] Suspicious process detected: PID=10352, Name=msedge.exe, CPU=0.0%, MEM=0.2923783092193203%
+[2025-09-20 15:42:31.051609] Suspicious process detected: PID=10476, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.026881837204922647%
+[2025-09-20 15:42:31.573027] Suspicious process detected: PID=10752, Name=powershell.exe, CPU=0.1%, MEM=0.2842524306725851%
+[2025-09-20 15:42:32.360491] Suspicious process detected: PID=11132, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.24993464800508405%
+[2025-09-20 15:42:32.615868] Suspicious process detected: PID=11240, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.28583672145842653%
+[2025-09-20 15:42:32.967240] Suspicious process detected: PID=11656, Name=VirtualCameraDataCenter.exe, CPU=0.0%, MEM=0.04604664509816598%
+[2025-09-20 15:42:33.450851] Suspicious process detected: PID=11824, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.39336407027811715%
+[2025-09-20 15:42:33.696255] Suspicious process detected: PID=12020, Name=MicrosoftStartFeedProvider.exe, CPU=0.0%, MEM=0.3184424479541312%
+[2025-09-20 15:42:34.083765] Suspicious process detected: PID=12424, Name=LenovoVantage-(GenericMessagingAddin).exe, CPU=0.0%, MEM=0.05545017750445071%
+[2025-09-20 15:42:34.352421] Suspicious process detected: PID=12464, Name=chrome.exe, CPU=0.6%, MEM=2.6017632134323327%
+[2025-09-20 15:42:36.505360] Suspicious process detected: PID=13588, Name=WebViewHost.exe, CPU=0.0%, MEM=0.7129564067058429%
+[2025-09-20 15:42:37.070877] Suspicious process detected: PID=13828, Name=chrome.exe, CPU=21.4%, MEM=3.494868814334663%
+[2025-09-20 15:42:37.585258] Suspicious process detected: PID=13908, Name=explorer.exe, CPU=0.8%, MEM=1.804583864304983%
+[2025-09-20 15:42:37.793301] Suspicious process detected: PID=13916, Name=SenaryAudioApp.exe, CPU=0.0%, MEM=0.42443661214236234%
+[2025-09-20 15:42:38.147339] Suspicious process detected: PID=14572, Name=chrome.exe, CPU=0.0%, MEM=0.12978407905304384%
+[2025-09-20 15:42:38.778958] Suspicious process detected: PID=15076, Name=chrome.exe, CPU=0.7%, MEM=0.3424112343592809%
+[2025-09-20 15:42:39.251782] Suspicious process detected: PID=15324, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.060024178321638116%
+[2025-09-20 15:42:40.188329] Suspicious process detected: PID=16088, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.6627701631027364%
+[2025-09-20 15:42:40.527122] Suspicious process detected: PID=16448, Name=SystemSettings.exe, CPU=0.0%, MEM=0.01801491941964873%
+[2025-09-20 15:42:40.700547] Suspicious process detected: PID=16508, Name=Code.exe, CPU=1.1%, MEM=1.0041337212971866%
+[2025-09-20 15:42:41.237339] Suspicious process detected: PID=17048, Name=CrossDeviceService.exe, CPU=0.1%, MEM=0.45826888634323454%
+[2025-09-20 15:42:41.814532] Suspicious process detected: PID=17580, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.24970467031036514%
+[2025-09-20 15:42:42.202770] Suspicious process detected: PID=17648, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.6843369602519329%
+[2025-09-20 15:50:56.088899] Process Monitor started.
+[2025-09-20 15:50:56.201093] Suspicious process detected: PID=0, Name=System Idle Process, CPU=0.0%, MEM=5.110615438198222e-05%
+[2025-09-20 15:50:56.874442] Suspicious process detected: PID=784, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.01727388018110999%
+[2025-09-20 15:50:57.378338] Suspicious process detected: PID=1164, Name=Code.exe, CPU=0.0%, MEM=0.9782484541027127%
+[2025-09-20 15:50:58.842632] Suspicious process detected: PID=1784, Name=StartMenuExperienceHost.exe, CPU=0.0%, MEM=0.8058418422950957%
+[2025-09-20 15:51:00.011079] Suspicious process detected: PID=1984, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.10019361566587615%
+[2025-09-20 15:51:01.337817] Suspicious process detected: PID=2452, Name=PhoneExperienceHost.exe, CPU=0.0%, MEM=1.1028708115631762%
+[2025-09-20 15:51:02.276032] Suspicious process detected: PID=2656, Name=chrome.exe, CPU=0.0%, MEM=0.42147245518820736%
+[2025-09-20 15:51:04.213721] Suspicious process detected: PID=3332, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.24208985330744975%
+[2025-09-20 15:51:04.843770] Suspicious process detected: PID=3540, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.24927026799811827%
+[2025-09-20 15:51:05.880234] Suspicious process detected: PID=3816, Name=chrome.exe, CPU=0.0%, MEM=0.40233320037215503%
+[2025-09-20 15:51:06.395317] Suspicious process detected: PID=4008, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.11907733971001856%
+[2025-09-20 15:51:13.180122] Suspicious process detected: PID=6164, Name=chrome.exe, CPU=0.0%, MEM=1.753758793772102%
+[2025-09-20 15:51:14.028548] Suspicious process detected: PID=7120, Name=chrome.exe, CPU=0.0%, MEM=0.3799998109072288%
+[2025-09-20 15:51:14.616059] Suspicious process detected: PID=7452, Name=python.exe, CPU=0.0%, MEM=0.025501971036609124%
+[2025-09-20 15:51:14.841144] Suspicious process detected: PID=7512, Name=chrome.exe, CPU=0.0%, MEM=0.3030850485623455%
+[2025-09-20 15:51:15.653203] Suspicious process detected: PID=7876, Name=Code.exe, CPU=0.0%, MEM=0.8109013515789119%
+[2025-09-20 15:51:17.770514] Suspicious process detected: PID=8524, Name=LockApp.exe, CPU=0.0%, MEM=0.6824460325397996%
+[2025-09-20 15:51:18.644399] Suspicious process detected: PID=8868, Name=msedge.exe, CPU=0.0%, MEM=0.8963763947827771%
+[2025-09-20 15:51:18.940779] Suspicious process detected: PID=8884, Name=SearchHost.exe, CPU=0.0%, MEM=0.7855782520826396%
+[2025-09-20 15:51:20.789379] Suspicious process detected: PID=10352, Name=msedge.exe, CPU=0.0%, MEM=0.29135618613168063%
+[2025-09-20 15:51:21.400458] Suspicious process detected: PID=10476, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.022665579468409112%
+[2025-09-20 15:51:21.879825] Suspicious process detected: PID=10752, Name=powershell.exe, CPU=0.0%, MEM=0.28512123529707883%
+[2025-09-20 15:51:22.692012] Suspicious process detected: PID=11132, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.24993464800508405%
+[2025-09-20 15:51:22.917688] Suspicious process detected: PID=11240, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.28596448684438147%
+[2025-09-20 15:51:23.298054] Suspicious process detected: PID=11656, Name=VirtualCameraDataCenter.exe, CPU=0.0%, MEM=0.04604664509816598%
+[2025-09-20 15:51:23.713287] Suspicious process detected: PID=11824, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.39313409258339826%
+[2025-09-20 15:51:24.206527] Suspicious process detected: PID=12020, Name=MicrosoftStartFeedProvider.exe, CPU=0.0%, MEM=0.31665373255076185%
+[2025-09-20 15:51:24.622763] Suspicious process detected: PID=12424, Name=LenovoVantage-(GenericMessagingAddin).exe, CPU=0.0%, MEM=0.0485763997400741%
+[2025-09-20 15:51:24.884190] Suspicious process detected: PID=12464, Name=chrome.exe, CPU=0.0%, MEM=2.8917395333957%
+[2025-09-20 15:51:27.044581] Suspicious process detected: PID=13588, Name=WebViewHost.exe, CPU=0.0%, MEM=0.7117043059234843%
+[2025-09-20 15:51:27.614922] Suspicious process detected: PID=13828, Name=chrome.exe, CPU=0.0%, MEM=3.483599907293436%
+[2025-09-20 15:51:28.159026] Suspicious process detected: PID=13908, Name=explorer.exe, CPU=0.0%, MEM=1.807675786645093%
+[2025-09-20 15:51:28.423300] Suspicious process detected: PID=13916, Name=SenaryAudioApp.exe, CPU=0.0%, MEM=0.4251776513809011%
+[2025-09-20 15:51:28.921427] Suspicious process detected: PID=14572, Name=chrome.exe, CPU=0.0%, MEM=0.13121505137573933%
+[2025-09-20 15:51:29.635986] Suspicious process detected: PID=15076, Name=chrome.exe, CPU=0.0%, MEM=0.3504093475200611%
+[2025-09-20 15:51:30.299681] Suspicious process detected: PID=15324, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.060024178321638116%
+[2025-09-20 15:51:31.574051] Suspicious process detected: PID=16088, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.6571229330435273%
+[2025-09-20 15:51:32.013562] Suspicious process detected: PID=16448, Name=SystemSettings.exe, CPU=0.0%, MEM=0.01801491941964873%
+[2025-09-20 15:51:32.244604] Suspicious process detected: PID=16508, Name=Code.exe, CPU=0.0%, MEM=1.011799644454484%
+[2025-09-20 15:51:33.008617] Suspicious process detected: PID=17048, Name=CrossDeviceService.exe, CPU=0.0%, MEM=0.4585244171151445%
+[2025-09-20 15:51:33.722693] Suspicious process detected: PID=17580, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.2497813295419381%
+[2025-09-20 15:51:34.371368] Suspicious process detected: PID=17648, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.684234747943169%
+[2025-09-20 15:51:34.745821] Suspicious process detected: PID=17752, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.022410048696499204%
+[2025-09-20 15:51:34.848562] Suspicious process detected: PID=17824, Name=python.exe, CPU=0.0%, MEM=0.26370775661102824%
+[2025-09-20 15:51:35.110785] Suspicious process detected: PID=17832, Name=chrome.exe, CPU=0.0%, MEM=4.039609313892212%
+[2025-09-20 15:51:35.421375] Suspicious process detected: PID=17960, Name=WidgetBoard.exe, CPU=0.0%, MEM=0.63811144361343%
+[2025-09-20 15:51:36.566592] Suspicious process detected: PID=18392, Name=msedge.exe, CPU=0.0%, MEM=0.13037179982843664%
+[2025-09-20 15:51:37.403445] Suspicious process detected: PID=18724, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.12273142974833029%
+[2025-09-20 15:51:37.852132] Suspicious process detected: PID=19124, Name=Code.exe, CPU=0.0%, MEM=0.2940137061595437%
+[2025-09-20 15:51:39.366311] Suspicious process detected: PID=20172, Name=Code.exe, CPU=0.0%, MEM=1.937255441080609%
+[2025-09-20 15:51:39.818201] Suspicious process detected: PID=20304, Name=Code.exe, CPU=0.0%, MEM=2.3927134889328348%
+[2025-09-20 15:51:40.269983] Suspicious process detected: PID=20408, Name=SDXHelper.exe, CPU=0.0%, MEM=0.20917748988545323%
+[2025-09-20 15:51:40.601274] Suspicious process detected: PID=20416, Name=msedge.exe, CPU=0.0%, MEM=1.1540280720995404%
+[2025-09-20 15:51:45.733649] Suspicious process detected: PID=0, Name=System Idle Process, CPU=1282.3%, MEM=5.110615438198222e-05%
+[2025-09-20 15:51:46.584110] Suspicious process detected: PID=784, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.01727388018110999%
+[2025-09-20 15:51:47.197498] Suspicious process detected: PID=1164, Name=Code.exe, CPU=0.0%, MEM=0.9782484541027127%
+[2025-09-20 15:51:48.323961] Suspicious process detected: PID=1548, Name=chrome.exe, CPU=0.0%, MEM=0.5467591926556368%
+[2025-09-20 15:51:49.126295] Suspicious process detected: PID=1784, Name=StartMenuExperienceHost.exe, CPU=0.1%, MEM=0.8063017976845335%
+[2025-09-20 15:51:50.641667] Suspicious process detected: PID=1984, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.10044914643778605%
+[2025-09-20 15:51:52.254423] Suspicious process detected: PID=2452, Name=PhoneExperienceHost.exe, CPU=0.2%, MEM=1.1022575377105925%
+[2025-09-20 15:51:53.228217] Suspicious process detected: PID=2656, Name=chrome.exe, CPU=0.0%, MEM=0.4223412598127011%
+[2025-09-20 15:51:55.457846] Suspicious process detected: PID=3332, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.24208985330744975%
+[2025-09-20 15:51:56.129209] Suspicious process detected: PID=3540, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.24927026799811827%
+[2025-09-20 15:51:57.152786] Suspicious process detected: PID=3816, Name=chrome.exe, CPU=0.0%, MEM=0.40233320037215503%
+[2025-09-20 15:51:57.625993] Suspicious process detected: PID=4008, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.11907733971001856%
+[2025-09-20 15:52:04.483834] Suspicious process detected: PID=6164, Name=chrome.exe, CPU=6.7%, MEM=1.7756066747703994%
+[2025-09-20 15:52:05.609808] Suspicious process detected: PID=7120, Name=chrome.exe, CPU=0.0%, MEM=0.3799998109072288%
+[2025-09-20 15:52:06.211176] Suspicious process detected: PID=7452, Name=python.exe, CPU=0.0%, MEM=0.025425311805036155%
+[2025-09-20 15:52:06.451567] Suspicious process detected: PID=7512, Name=chrome.exe, CPU=0.0%, MEM=0.3030850485623455%
+[2025-09-20 15:52:07.269378] Suspicious process detected: PID=7876, Name=Code.exe, CPU=1.0%, MEM=0.8555681305087643%
+[2025-09-20 15:52:09.384514] Suspicious process detected: PID=8524, Name=LockApp.exe, CPU=0.0%, MEM=0.6824460325397996%
+[2025-09-20 15:52:10.255449] Suspicious process detected: PID=8868, Name=msedge.exe, CPU=0.0%, MEM=0.8956609086214293%
+[2025-09-20 15:52:10.587074] Suspicious process detected: PID=8884, Name=SearchHost.exe, CPU=0.0%, MEM=0.7861404197808415%
+[2025-09-20 15:52:12.538376] Suspicious process detected: PID=10352, Name=msedge.exe, CPU=0.0%, MEM=0.29135618613168063%
+[2025-09-20 15:52:13.171184] Suspicious process detected: PID=10476, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.022691132545600103%
+[2025-09-20 15:52:13.437903] Suspicious process detected: PID=10480, Name=chrome.exe, CPU=0.0%, MEM=0.37928432474588103%
+[2025-09-20 15:52:13.975846] Suspicious process detected: PID=10752, Name=powershell.exe, CPU=0.1%, MEM=0.28522344760584273%
+[2025-09-20 15:52:14.848739] Suspicious process detected: PID=11132, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.24993464800508405%
+[2025-09-20 15:52:15.083130] Suspicious process detected: PID=11240, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.28596448684438147%
+[2025-09-20 15:52:15.471563] Suspicious process detected: PID=11656, Name=VirtualCameraDataCenter.exe, CPU=0.0%, MEM=0.04604664509816598%
+[2025-09-20 15:52:15.948569] Suspicious process detected: PID=11824, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.3932107518149712%
+[2025-09-20 15:52:16.461537] Suspicious process detected: PID=12020, Name=MicrosoftStartFeedProvider.exe, CPU=0.0%, MEM=0.31604045869817804%
+[2025-09-20 15:52:16.894349] Suspicious process detected: PID=12424, Name=LenovoVantage-(GenericMessagingAddin).exe, CPU=0.0%, MEM=0.0485763997400741%
+[2025-09-20 15:52:17.170323] Suspicious process detected: PID=12464, Name=chrome.exe, CPU=1.2%, MEM=2.891356237237835%
+[2025-09-20 15:52:19.462768] Suspicious process detected: PID=13588, Name=WebViewHost.exe, CPU=0.0%, MEM=0.7117043059234843%
+[2025-09-20 15:52:20.059399] Suspicious process detected: PID=13828, Name=chrome.exe, CPU=0.4%, MEM=3.4738897379608593%
+[2025-09-20 15:52:20.718291] Suspicious process detected: PID=13908, Name=explorer.exe, CPU=0.6%, MEM=1.8283737791697958%
+[2025-09-20 15:52:21.006460] Suspicious process detected: PID=13916, Name=SenaryAudioApp.exe, CPU=0.0%, MEM=0.42430884675640734%
+[2025-09-20 15:52:21.492114] Suspicious process detected: PID=14572, Name=chrome.exe, CPU=0.0%, MEM=0.13111283906697538%
+[2025-09-20 15:52:22.203303] Suspicious process detected: PID=15076, Name=chrome.exe, CPU=0.8%, MEM=0.34997494520781425%
+[2025-09-20 15:52:22.838831] Suspicious process detected: PID=15324, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.060024178321638116%
+[2025-09-20 15:52:23.844861] Suspicious process detected: PID=16088, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.6574551230470103%
+[2025-09-20 15:52:24.182212] Suspicious process detected: PID=16448, Name=SystemSettings.exe, CPU=0.0%, MEM=0.01801491941964873%
+[2025-09-20 15:52:24.365510] Suspicious process detected: PID=16508, Name=Code.exe, CPU=0.4%, MEM=1.0120040690720118%
+[2025-09-20 15:52:24.910623] Suspicious process detected: PID=17048, Name=CrossDeviceService.exe, CPU=0.2%, MEM=0.4593421155852562%
+[2025-09-20 15:52:25.478758] Suspicious process detected: PID=17580, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.250036860313848%
+[2025-09-20 15:52:25.899834] Suspicious process detected: PID=17648, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.6842091948659779%
+[2025-09-20 15:52:26.189531] Suspicious process detected: PID=17752, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.022435601773690195%
+[2025-09-20 15:52:26.290351] Suspicious process detected: PID=17824, Name=python.exe, CPU=36.9%, MEM=0.26544536586001566%
+[2025-09-20 15:52:26.472310] Suspicious process detected: PID=17832, Name=chrome.exe, CPU=74.1%, MEM=2.2442245573759854%
+[2025-09-20 15:52:26.673433] Suspicious process detected: PID=17960, Name=WidgetBoard.exe, CPU=0.1%, MEM=0.6382136559221939%
+[2025-09-20 15:52:27.510018] Suspicious process detected: PID=18392, Name=msedge.exe, CPU=0.0%, MEM=0.13037179982843664%
+[2025-09-20 15:52:28.139071] Suspicious process detected: PID=18724, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.12273142974833029%
+[2025-09-20 15:52:28.477727] Suspicious process detected: PID=19124, Name=Code.exe, CPU=0.2%, MEM=0.2948569577068464%
+[2025-09-20 15:52:29.325692] Suspicious process detected: PID=19736, Name=chrome.exe, CPU=0.0%, MEM=0.7549401125306413%
+[2025-09-20 15:52:29.830019] Suspicious process detected: PID=20172, Name=Code.exe, CPU=0.1%, MEM=1.9394530057190342%
+[2025-09-20 15:52:30.179432] Suspicious process detected: PID=20304, Name=Code.exe, CPU=5.6%, MEM=2.406435491384397%
+[2025-09-20 15:52:30.556476] Suspicious process detected: PID=20408, Name=SDXHelper.exe, CPU=0.2%, MEM=0.20894751219073432%
+[2025-09-20 15:52:30.785695] Suspicious process detected: PID=20416, Name=msedge.exe, CPU=0.0%, MEM=1.1538747536363945%
+[2025-09-20 15:52:35.895066] Suspicious process detected: PID=0, Name=System Idle Process, CPU=1219.4%, MEM=5.110615438198222e-05%
+[2025-09-20 15:52:36.576294] Suspicious process detected: PID=784, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.01727388018110999%
+[2025-09-20 15:52:37.088289] Suspicious process detected: PID=1164, Name=Code.exe, CPU=0.0%, MEM=0.9785295379518135%
+[2025-09-20 15:52:38.052973] Suspicious process detected: PID=1548, Name=chrome.exe, CPU=0.1%, MEM=0.5469636172731647%
+[2025-09-20 15:52:38.714663] Suspicious process detected: PID=1784, Name=StartMenuExperienceHost.exe, CPU=0.0%, MEM=0.8062762446073424%
+[2025-09-20 15:52:39.849302] Suspicious process detected: PID=1984, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.10039804028340407%
+[2025-09-20 15:52:41.187955] Suspicious process detected: PID=2452, Name=PhoneExperienceHost.exe, CPU=0.2%, MEM=1.1031263423350863%
+[2025-09-20 15:52:41.917336] Suspicious process detected: PID=2656, Name=chrome.exe, CPU=0.1%, MEM=0.42492212060899115%
+[2025-09-20 15:52:43.815955] Suspicious process detected: PID=3332, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.24208985330744975%
+[2025-09-20 15:52:44.333731] Suspicious process detected: PID=3540, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.24927026799811827%
+[2025-09-20 15:52:45.196541] Suspicious process detected: PID=3816, Name=chrome.exe, CPU=0.1%, MEM=0.4048885080912541%
+[2025-09-20 15:52:45.595012] Suspicious process detected: PID=4008, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.11907733971001856%
+[2025-09-20 15:52:51.423646] Suspicious process detected: PID=6164, Name=chrome.exe, CPU=5.0%, MEM=1.7699849977883813%
+[2025-09-20 15:52:52.268024] Suspicious process detected: PID=7120, Name=chrome.exe, CPU=0.0%, MEM=0.3799998109072288%
+[2025-09-20 15:52:52.769360] Suspicious process detected: PID=7452, Name=python.exe, CPU=0.0%, MEM=0.025425311805036155%
+[2025-09-20 15:52:52.939088] Suspicious process detected: PID=7512, Name=chrome.exe, CPU=0.1%, MEM=0.3030850485623455%
+[2025-09-20 15:52:53.534808] Suspicious process detected: PID=7876, Name=Code.exe, CPU=1.1%, MEM=0.8700056191216743%
+[2025-09-20 15:52:55.088473] Suspicious process detected: PID=8524, Name=LockApp.exe, CPU=0.0%, MEM=0.6824460325397996%
+[2025-09-20 15:52:55.730765] Suspicious process detected: PID=8868, Name=msedge.exe, CPU=0.0%, MEM=0.8956609086214293%
+[2025-09-20 15:52:55.940412] Suspicious process detected: PID=8884, Name=SearchHost.exe, CPU=0.0%, MEM=0.7861404197808415%
+[2025-09-20 15:52:57.533466] Suspicious process detected: PID=10352, Name=msedge.exe, CPU=0.0%, MEM=0.2913817392088716%
+[2025-09-20 15:52:57.998560] Suspicious process detected: PID=10476, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.022665579468409112%
+[2025-09-20 15:52:58.418045] Suspicious process detected: PID=10752, Name=powershell.exe, CPU=0.0%, MEM=0.28532565991460673%
+[2025-09-20 15:52:59.057254] Suspicious process detected: PID=11132, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.24996020108227504%
+[2025-09-20 15:52:59.244801] Suspicious process detected: PID=11240, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.28596448684438147%
+[2025-09-20 15:52:59.546664] Suspicious process detected: PID=11656, Name=VirtualCameraDataCenter.exe, CPU=0.0%, MEM=0.04604664509816598%
+[2025-09-20 15:52:59.908306] Suspicious process detected: PID=11824, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.3932107518149712%
+[2025-09-20 15:53:00.273604] Suspicious process detected: PID=12020, Name=MicrosoftStartFeedProvider.exe, CPU=0.0%, MEM=0.316142671006942%
+[2025-09-20 15:53:00.579307] Suspicious process detected: PID=12424, Name=LenovoVantage-(GenericMessagingAddin).exe, CPU=0.0%, MEM=0.04875527128041104%
+[2025-09-20 15:53:00.758371] Suspicious process detected: PID=12464, Name=chrome.exe, CPU=6.2%, MEM=2.6018143195867145%
+[2025-09-20 15:53:02.357688] Suspicious process detected: PID=13588, Name=WebViewHost.exe, CPU=0.0%, MEM=0.7117043059234843%
+[2025-09-20 15:53:02.731289] Suspicious process detected: PID=13828, Name=chrome.exe, CPU=0.0%, MEM=3.4724587656381636%
+[2025-09-20 15:53:03.062626] Suspicious process detected: PID=13908, Name=explorer.exe, CPU=0.1%, MEM=1.833535500762376%
+[2025-09-20 15:53:03.251384] Suspicious process detected: PID=13916, Name=SenaryAudioApp.exe, CPU=0.0%, MEM=0.4242832936792164%
+[2025-09-20 15:53:03.596010] Suspicious process detected: PID=14572, Name=chrome.exe, CPU=0.0%, MEM=0.1308317552178745%
+[2025-09-20 15:53:04.116245] Suspicious process detected: PID=15076, Name=chrome.exe, CPU=0.6%, MEM=0.34938722443242143%
+[2025-09-20 15:53:04.614033] Suspicious process detected: PID=15324, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.060024178321638116%
+[2025-09-20 15:53:05.532400] Suspicious process detected: PID=16088, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.6574295699698193%
+[2025-09-20 15:53:05.853780] Suspicious process detected: PID=16448, Name=SystemSettings.exe, CPU=0.0%, MEM=0.01801491941964873%
+[2025-09-20 15:53:06.031016] Suspicious process detected: PID=16508, Name=Code.exe, CPU=0.3%, MEM=1.0122595998439219%
+[2025-09-20 15:53:06.570522] Suspicious process detected: PID=17048, Name=CrossDeviceService.exe, CPU=0.2%, MEM=0.4593421155852562%
+[2025-09-20 15:53:07.133853] Suspicious process detected: PID=17580, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.2497557764647471%
+[2025-09-20 15:53:07.559613] Suspicious process detected: PID=17648, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.6842091948659779%
+[2025-09-20 15:53:07.836102] Suspicious process detected: PID=17752, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.022410048696499204%
+[2025-09-20 15:53:07.937293] Suspicious process detected: PID=17824, Name=python.exe, CPU=24.3%, MEM=0.2668763381827111%
+[2025-09-20 15:53:08.120110] Suspicious process detected: PID=17832, Name=chrome.exe, CPU=27.7%, MEM=2.2473164797160954%
+[2025-09-20 15:53:08.330804] Suspicious process detected: PID=17960, Name=WidgetBoard.exe, CPU=0.0%, MEM=0.6382136559221939%
+[2025-09-20 15:53:09.176068] Suspicious process detected: PID=18392, Name=msedge.exe, CPU=0.0%, MEM=0.13037179982843664%
+[2025-09-20 15:53:09.801318] Suspicious process detected: PID=18724, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.12273142974833029%
+[2025-09-20 15:53:10.150513] Suspicious process detected: PID=19124, Name=Code.exe, CPU=0.0%, MEM=0.29444810847179054%
+[2025-09-20 15:53:10.995556] Suspicious process detected: PID=19736, Name=chrome.exe, CPU=0.1%, MEM=0.7634748403124323%
+[2025-09-20 15:53:11.520864] Suspicious process detected: PID=20172, Name=Code.exe, CPU=0.2%, MEM=1.9392741341786972%
+[2025-09-20 15:53:11.872928] Suspicious process detected: PID=20304, Name=Code.exe, CPU=3.3%, MEM=2.393940036638002%
+[2025-09-20 15:53:12.232112] Suspicious process detected: PID=20408, Name=SDXHelper.exe, CPU=0.0%, MEM=0.2092285960398352%
+[2025-09-20 15:53:12.465778] Suspicious process detected: PID=20416, Name=msedge.exe, CPU=0.0%, MEM=1.1538747536363945%
+[2025-09-20 15:53:17.577445] Suspicious process detected: PID=0, Name=System Idle Process, CPU=1291.4%, MEM=5.110615438198222e-05%
+[2025-09-20 15:53:18.261121] Suspicious process detected: PID=784, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.01727388018110999%
+[2025-09-20 15:53:18.764682] Suspicious process detected: PID=1164, Name=Code.exe, CPU=0.0%, MEM=0.9785295379518135%
+[2025-09-20 15:53:20.216040] Suspicious process detected: PID=1784, Name=StartMenuExperienceHost.exe, CPU=0.0%, MEM=0.8062762446073424%
+[2025-09-20 15:53:21.379883] Suspicious process detected: PID=1984, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.10039804028340407%
+[2025-09-20 15:53:22.709642] Suspicious process detected: PID=2452, Name=PhoneExperienceHost.exe, CPU=0.2%, MEM=1.1029219177175582%
+[2025-09-20 15:53:23.452533] Suspicious process detected: PID=2656, Name=chrome.exe, CPU=0.0%, MEM=0.42492212060899115%
+[2025-09-20 15:53:25.352006] Suspicious process detected: PID=3332, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.24211540638464077%
+[2025-09-20 15:53:25.875746] Suspicious process detected: PID=3540, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.24927026799811827%
+[2025-09-20 15:53:26.725113] Suspicious process detected: PID=3816, Name=chrome.exe, CPU=0.0%, MEM=0.4043263403930524%
+[2025-09-20 15:53:27.125377] Suspicious process detected: PID=4008, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.11907733971001856%
+[2025-09-20 15:53:32.967920] Suspicious process detected: PID=6164, Name=chrome.exe, CPU=3.5%, MEM=1.7564929730315377%
+[2025-09-20 15:53:33.812377] Suspicious process detected: PID=7120, Name=chrome.exe, CPU=0.0%, MEM=0.3799998109072288%
+[2025-09-20 15:53:34.312491] Suspicious process detected: PID=7452, Name=python.exe, CPU=0.0%, MEM=0.025425311805036155%
+[2025-09-20 15:53:34.485241] Suspicious process detected: PID=7512, Name=chrome.exe, CPU=0.0%, MEM=0.3032383670254915%
+[2025-09-20 15:53:35.111728] Suspicious process detected: PID=7876, Name=Code.exe, CPU=1.2%, MEM=0.8687024121849338%
+[2025-09-20 15:53:36.679210] Suspicious process detected: PID=8524, Name=LockApp.exe, CPU=0.0%, MEM=0.6824460325397996%
+[2025-09-20 15:53:37.345871] Suspicious process detected: PID=8868, Name=msedge.exe, CPU=0.0%, MEM=0.8956609086214293%
+[2025-09-20 15:53:37.552960] Suspicious process detected: PID=8884, Name=SearchHost.exe, CPU=0.0%, MEM=0.7856038051598306%
+[2025-09-20 15:53:39.140736] Suspicious process detected: PID=10352, Name=msedge.exe, CPU=0.0%, MEM=0.2913817392088716%
+[2025-09-20 15:53:39.616166] Suspicious process detected: PID=10476, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.022665579468409112%
+[2025-09-20 15:53:40.037306] Suspicious process detected: PID=10752, Name=powershell.exe, CPU=0.1%, MEM=0.2853767660689887%
+[2025-09-20 15:53:40.695800] Suspicious process detected: PID=11132, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.24993464800508405%
+[2025-09-20 15:53:40.872641] Suspicious process detected: PID=11240, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.28596448684438147%
+[2025-09-20 15:53:41.172080] Suspicious process detected: PID=11656, Name=VirtualCameraDataCenter.exe, CPU=0.0%, MEM=0.04604664509816598%
+[2025-09-20 15:53:41.520130] Suspicious process detected: PID=11824, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.3932107518149712%
+[2025-09-20 15:53:41.892689] Suspicious process detected: PID=12020, Name=MicrosoftStartFeedProvider.exe, CPU=0.0%, MEM=0.31621933023851495%
+[2025-09-20 15:53:42.223640] Suspicious process detected: PID=12424, Name=LenovoVantage-(GenericMessagingAddin).exe, CPU=0.0%, MEM=0.04875527128041104%
+[2025-09-20 15:53:42.422293] Suspicious process detected: PID=12464, Name=chrome.exe, CPU=1.0%, MEM=2.689589139737769%
+[2025-09-20 15:53:44.049916] Suspicious process detected: PID=13588, Name=WebViewHost.exe, CPU=0.0%, MEM=0.7117043059234843%
+[2025-09-20 15:53:44.448705] Suspicious process detected: PID=13828, Name=chrome.exe, CPU=0.0%, MEM=3.4688813348314254%
+[2025-09-20 15:53:44.791731] Suspicious process detected: PID=13908, Name=explorer.exe, CPU=0.0%, MEM=1.8322322938256357%
+[2025-09-20 15:53:44.976622] Suspicious process detected: PID=13916, Name=SenaryAudioApp.exe, CPU=0.0%, MEM=0.4242321875248344%
+[2025-09-20 15:53:45.331037] Suspicious process detected: PID=14572, Name=chrome.exe, CPU=0.0%, MEM=0.13080620214068348%
+[2025-09-20 15:53:45.859592] Suspicious process detected: PID=15076, Name=chrome.exe, CPU=0.7%, MEM=0.34609087747478356%
+[2025-09-20 15:53:46.359967] Suspicious process detected: PID=15324, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.05631898212894441%
+[2025-09-20 15:53:47.283224] Suspicious process detected: PID=16088, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.6536477145455526%
+[2025-09-20 15:53:47.622153] Suspicious process detected: PID=16448, Name=SystemSettings.exe, CPU=0.0%, MEM=0.01801491941964873%
+[2025-09-20 15:53:47.804295] Suspicious process detected: PID=16508, Name=Code.exe, CPU=0.4%, MEM=1.0103686721317884%
+[2025-09-20 15:53:48.349115] Suspicious process detected: PID=17048, Name=CrossDeviceService.exe, CPU=0.1%, MEM=0.4583710986519985%
+[2025-09-20 15:53:48.922958] Suspicious process detected: PID=17580, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.24561617795980656%
+[2025-09-20 15:53:49.345302] Suspicious process detected: PID=17648, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.6817816525328338%
+[2025-09-20 15:53:49.636001] Suspicious process detected: PID=17752, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.022410048696499204%
+[2025-09-20 15:53:49.737368] Suspicious process detected: PID=17824, Name=python.exe, CPU=25.6%, MEM=0.267208528186194%
+[2025-09-20 15:53:49.932607] Suspicious process detected: PID=17832, Name=chrome.exe, CPU=47.7%, MEM=2.417448867653714%
+[2025-09-20 15:53:50.140572] Suspicious process detected: PID=17960, Name=WidgetBoard.exe, CPU=0.0%, MEM=0.6376259351468011%
+[2025-09-20 15:53:51.000599] Suspicious process detected: PID=18392, Name=msedge.exe, CPU=0.0%, MEM=0.13037179982843664%
+[2025-09-20 15:53:51.643470] Suspicious process detected: PID=18724, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.12204149666417353%
+[2025-09-20 15:53:52.009034] Suspicious process detected: PID=19124, Name=Code.exe, CPU=0.1%, MEM=0.29360485692448784%
+[2025-09-20 15:53:52.875083] Suspicious process detected: PID=19736, Name=chrome.exe, CPU=0.1%, MEM=0.7524359109659242%
+[2025-09-20 15:53:53.382241] Suspicious process detected: PID=20172, Name=Code.exe, CPU=0.4%, MEM=1.9258587686534272%
+[2025-09-20 15:53:53.741903] Suspicious process detected: PID=20304, Name=Code.exe, CPU=2.8%, MEM=2.3603632932090397%
+[2025-09-20 15:53:54.098642] Suspicious process detected: PID=20408, Name=SDXHelper.exe, CPU=0.1%, MEM=0.20646886370320813%
+[2025-09-20 15:53:54.336779] Suspicious process detected: PID=20416, Name=msedge.exe, CPU=0.0%, MEM=1.1538747536363945%
+[2025-09-20 15:53:59.457772] Suspicious process detected: PID=0, Name=System Idle Process, CPU=1274.7%, MEM=5.110615438198222e-05%
+[2025-09-20 15:54:00.127137] Suspicious process detected: PID=784, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.01727388018110999%
+[2025-09-20 15:54:00.624643] Suspicious process detected: PID=1164, Name=Code.exe, CPU=0.0%, MEM=0.976996353320354%
+[2025-09-20 15:54:02.066442] Suspicious process detected: PID=1784, Name=StartMenuExperienceHost.exe, CPU=0.0%, MEM=0.8030054507268956%
+[2025-09-20 15:54:03.206313] Suspicious process detected: PID=1984, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.09965700104486533%
+[2025-09-20 15:54:04.544198] Suspicious process detected: PID=2452, Name=PhoneExperienceHost.exe, CPU=0.1%, MEM=1.1022064315562106%
+[2025-09-20 15:54:05.268378] Suspicious process detected: PID=2656, Name=chrome.exe, CPU=0.0%, MEM=0.4218557513460722%
+[2025-09-20 15:54:07.161389] Suspicious process detected: PID=3332, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.24198764099868578%
+[2025-09-20 15:54:07.682370] Suspicious process detected: PID=3540, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.2456928371913795%
+[2025-09-20 15:54:08.537630] Suspicious process detected: PID=3816, Name=chrome.exe, CPU=0.0%, MEM=0.4010810995897965%
+[2025-09-20 15:54:08.928384] Suspicious process detected: PID=4008, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.11907733971001856%
+[2025-09-20 15:54:14.804909] Suspicious process detected: PID=6164, Name=chrome.exe, CPU=3.9%, MEM=1.752915542224799%
+[2025-09-20 15:54:15.651038] Suspicious process detected: PID=7120, Name=chrome.exe, CPU=0.0%, MEM=0.3796931739809369%
+[2025-09-20 15:54:16.164330] Suspicious process detected: PID=7452, Name=python.exe, CPU=0.0%, MEM=0.025450864882227142%
+[2025-09-20 17:49:51.299019] Process Monitor started.
+[2025-09-20 17:49:51.436360] Suspicious process detected: PID=0, Name=System Idle Process, CPU=0.0%, MEM=5.110615438198222e-05%
+[2025-09-20 17:49:52.209816] Suspicious process detected: PID=832, Name=python.exe, CPU=0.0%, MEM=0.2509823241699147%
+[2025-09-20 17:49:53.573732] Suspicious process detected: PID=1216, Name=Code.exe, CPU=0.0%, MEM=0.3145072740667186%
+[2025-09-20 17:50:07.331970] Suspicious process detected: PID=4780, Name=chrome.exe, CPU=0.0%, MEM=0.29102399612819774%
+[2025-09-20 17:50:11.788221] Suspicious process detected: PID=5760, Name=Code.exe, CPU=0.0%, MEM=2.21366307705556%
+[2025-09-20 17:50:14.678924] Suspicious process detected: PID=6076, Name=Code.exe, CPU=0.0%, MEM=0.9293909705135377%
+[2025-09-20 17:50:17.902601] Suspicious process detected: PID=6620, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.003040816185727942%
+[2025-09-20 17:50:19.319320] Suspicious process detected: PID=7180, Name=LenovoVantage-(GenericMessagingAddin).exe, CPU=0.0%, MEM=0.03953061041446325%
+[2025-09-20 17:50:20.444075] Suspicious process detected: PID=7304, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.8330303164263102%
+[2025-09-20 17:50:20.754545] Suspicious process detected: PID=7312, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.00012776538595495556%
+[2025-09-20 17:50:21.667388] Suspicious process detected: PID=7576, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.12641107286383302%
+[2025-09-20 17:50:24.556113] Suspicious process detected: PID=8800, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.00367964311550272%
+[2025-09-20 17:50:26.452289] Suspicious process detected: PID=8868, Name=chrome.exe, CPU=0.0%, MEM=1.2914269681554997%
+[2025-09-20 17:50:27.362909] Suspicious process detected: PID=8904, Name=SystemSettings.exe, CPU=0.0%, MEM=0.05182164054332997%
+[2025-09-20 17:50:29.665486] Suspicious process detected: PID=8992, Name=explorer.exe, CPU=0.0%, MEM=1.7042624832531519%
+[2025-09-20 17:50:31.737988] Suspicious process detected: PID=9288, Name=SenaryAudioApp.exe, CPU=0.0%, MEM=0.44265595617953896%
+[2025-09-20 17:50:33.148276] Suspicious process detected: PID=9304, Name=msedge.exe, CPU=0.0%, MEM=1.4875212825191655%
+[2025-09-20 17:50:34.328942] Suspicious process detected: PID=9792, Name=Code.exe, CPU=0.0%, MEM=1.4017396023890083%
+[2025-09-20 17:50:35.459885] Suspicious process detected: PID=9952, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.6475405290969057%
+[2025-09-20 17:50:36.137438] Suspicious process detected: PID=9968, Name=msedge.exe, CPU=0.0%, MEM=0.31085318402840684%
+[2025-09-20 17:50:38.591115] Suspicious process detected: PID=10600, Name=SearchHost.exe, CPU=0.0%, MEM=0.8129455977541911%
+[2025-09-20 17:50:39.428325] Suspicious process detected: PID=10624, Name=StartMenuExperienceHost.exe, CPU=0.0%, MEM=0.8446314134710201%
+[2025-09-20 17:50:40.309475] Suspicious process detected: PID=10748, Name=WidgetBoard.exe, CPU=0.0%, MEM=0.6684429462391365%
+[2025-09-20 17:50:44.270370] Suspicious process detected: PID=11520, Name=PhoneExperienceHost.exe, CPU=0.0%, MEM=1.060810446506805%
+[2025-09-20 17:50:44.888268] Suspicious process detected: PID=11716, Name=chrome.exe, CPU=0.0%, MEM=2.506220257815217%
+[2025-09-20 17:50:46.743721] Suspicious process detected: PID=12448, Name=chrome.exe, CPU=0.0%, MEM=0.5348259056074439%
+[2025-09-20 17:50:47.613292] Suspicious process detected: PID=12480, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.2509312180155327%
+[2025-09-20 17:50:47.970444] Suspicious process detected: PID=12716, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.12209260281855552%
+[2025-09-20 17:50:48.557196] Suspicious process detected: PID=12752, Name=LockApp.exe, CPU=0.0%, MEM=0.9549696007817198%
+[2025-09-20 17:50:49.203431] Suspicious process detected: PID=12836, Name=msedge.exe, CPU=0.0%, MEM=2.063257664709386%
+[2025-09-20 17:50:50.150278] Suspicious process detected: PID=13220, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.5508221319290044%
+[2025-09-20 17:50:51.019619] Suspicious process detected: PID=13532, Name=chrome.exe, CPU=0.0%, MEM=0.30482265781133294%
+[2025-09-20 17:50:52.724948] Suspicious process detected: PID=14072, Name=python.exe, CPU=0.0%, MEM=0.025553077190991112%
+[2025-09-20 17:50:53.174532] Suspicious process detected: PID=14092, Name=Code.exe, CPU=0.0%, MEM=2.7124846969008973%
+[2025-09-20 17:50:55.658504] Suspicious process detected: PID=14576, Name=chrome.exe, CPU=0.0%, MEM=0.13607013604202764%
+[2025-09-20 17:50:56.449875] Suspicious process detected: PID=14844, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.8287629525354147%
+[2025-09-20 17:50:56.856578] Suspicious process detected: PID=14884, Name=msedge.exe, CPU=0.0%, MEM=0.12390687129911589%
+[2025-09-20 17:50:57.837590] Suspicious process detected: PID=14952, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.2518766818715994%
+[2025-09-20 17:50:59.553220] Suspicious process detected: PID=15376, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.028006172601326255%
+[2025-09-20 17:51:00.296895] Suspicious process detected: PID=15444, Name=msedge.exe, CPU=0.0%, MEM=1.23058509136375%
+[2025-09-20 17:51:01.692474] Suspicious process detected: PID=15888, Name=CrossDeviceService.exe, CPU=0.0%, MEM=0.4614119148377264%
+[2025-09-20 17:51:03.103317] Suspicious process detected: PID=16336, Name=powershell.exe, CPU=0.0%, MEM=0.4589588194273913%
+[2025-09-20 17:51:04.006593] Suspicious process detected: PID=16380, Name=WebViewHost.exe, CPU=0.0%, MEM=0.7885168559596036%
+[2025-09-20 17:51:05.232073] Suspicious process detected: PID=16624, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.26953385821057424%
+[2025-09-20 17:51:05.659491] Suspicious process detected: PID=16636, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.01571514247245953%
+[2025-09-20 17:51:12.104167] Suspicious process detected: PID=0, Name=System Idle Process, CPU=1245.6%, MEM=5.110615438198222e-05%
+[2025-09-20 17:51:12.960722] Suspicious process detected: PID=832, Name=python.exe, CPU=48.7%, MEM=0.2623023373655237%
+[2025-09-20 17:51:14.478912] Suspicious process detected: PID=1216, Name=Code.exe, CPU=0.0%, MEM=0.3131529609755961%
+[2025-09-20 17:51:19.391477] Suspicious process detected: PID=2448, Name=msedge.exe, CPU=2.1%, MEM=0.5420318733753035%
+[2025-09-20 17:51:29.345214] Suspicious process detected: PID=4780, Name=chrome.exe, CPU=0.0%, MEM=0.29102399612819774%
+[2025-09-20 17:51:34.238013] Suspicious process detected: PID=5760, Name=Code.exe, CPU=12.7%, MEM=2.1610492911193093%
+[2025-09-20 17:51:37.358674] Suspicious process detected: PID=6076, Name=Code.exe, CPU=0.4%, MEM=0.9335816751728602%
+[2025-09-20 17:51:40.881896] Suspicious process detected: PID=6620, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.012853197827068528%
+[2025-09-20 17:51:42.489702] Suspicious process detected: PID=7180, Name=LenovoVantage-(GenericMessagingAddin).exe, CPU=0.0%, MEM=0.03953061041446325%
+[2025-09-20 17:51:43.968109] Suspicious process detected: PID=7304, Name=msedgewebview2.exe, CPU=0.1%, MEM=0.7280838284029096%
+[2025-09-20 17:51:44.279950] Suspicious process detected: PID=7312, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.00012776538595495556%
+[2025-09-20 17:51:45.206830] Suspicious process detected: PID=7576, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.126436625941024%
+[2025-09-20 17:51:48.048610] Suspicious process detected: PID=8736, Name=chrome.exe, CPU=0.0%, MEM=0.3687309038660017%
+[2025-09-20 17:51:49.119467] Suspicious process detected: PID=8800, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.00367964311550272%
+[2025-09-20 17:51:50.586697] Suspicious process detected: PID=8868, Name=chrome.exe, CPU=1.2%, MEM=1.3116650052907646%
+[2025-09-20 17:51:51.639640] Suspicious process detected: PID=8904, Name=SystemSettings.exe, CPU=0.0%, MEM=0.03817629732334072%
+[2025-09-20 17:51:53.865298] Suspicious process detected: PID=8992, Name=explorer.exe, CPU=0.0%, MEM=1.6864519884510314%
+[2025-09-20 17:51:55.618049] Suspicious process detected: PID=9288, Name=SenaryAudioApp.exe, CPU=0.0%, MEM=0.4416082800147083%
+[2025-09-20 17:51:57.048904] Suspicious process detected: PID=9304, Name=msedge.exe, CPU=1.0%, MEM=1.4825384324669222%
+[2025-09-20 17:51:58.226657] Suspicious process detected: PID=9792, Name=Code.exe, CPU=0.6%, MEM=1.40281283163103%
+[2025-09-20 17:51:59.448057] Suspicious process detected: PID=9952, Name=msedgewebview2.exe, CPU=0.1%, MEM=0.6479238252547705%
+[2025-09-20 17:51:59.892377] Suspicious process detected: PID=9968, Name=msedge.exe, CPU=0.5%, MEM=0.30988216709514915%
+[2025-09-20 17:52:02.383622] Suspicious process detected: PID=10600, Name=SearchHost.exe, CPU=0.0%, MEM=0.81343110622082%
+[2025-09-20 17:52:03.136385] Suspicious process detected: PID=10624, Name=StartMenuExperienceHost.exe, CPU=0.0%, MEM=0.8445803073166381%
+[2025-09-20 17:52:04.036105] Suspicious process detected: PID=10748, Name=WidgetBoard.exe, CPU=0.0%, MEM=0.6684684993163275%
+[2025-09-20 17:52:07.543279] Suspicious process detected: PID=11520, Name=PhoneExperienceHost.exe, CPU=0.0%, MEM=1.060376044194558%
+[2025-09-20 17:52:07.976328] Suspicious process detected: PID=11716, Name=chrome.exe, CPU=0.0%, MEM=2.5077789955238674%
+[2025-09-20 17:52:09.630151] Suspicious process detected: PID=12448, Name=chrome.exe, CPU=0.0%, MEM=0.5348770117618259%
+[2025-09-20 17:52:10.498065] Suspicious process detected: PID=12480, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.2509312180155327%
+[2025-09-20 17:52:10.891039] Suspicious process detected: PID=12716, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.12209260281855552%
+[2025-09-20 17:52:11.572196] Suspicious process detected: PID=12752, Name=LockApp.exe, CPU=0.0%, MEM=0.9549696007817198%
+[2025-09-20 17:52:12.037593] Suspicious process detected: PID=12836, Name=msedge.exe, CPU=3.5%, MEM=2.0603957200639953%
+[2025-09-20 17:52:12.902324] Suspicious process detected: PID=13220, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.5507965788518133%
+[2025-09-20 17:52:13.741255] Suspicious process detected: PID=13532, Name=chrome.exe, CPU=0.3%, MEM=0.3058703339761636%
+[2025-09-20 17:52:15.345031] Suspicious process detected: PID=14072, Name=python.exe, CPU=0.0%, MEM=0.025553077190991112%
+[2025-09-20 17:52:15.744666] Suspicious process detected: PID=14092, Name=Code.exe, CPU=0.6%, MEM=2.713174629985054%
+[2025-09-20 17:52:17.838196] Suspicious process detected: PID=14576, Name=chrome.exe, CPU=0.0%, MEM=0.13640232604551053%
+[2025-09-20 17:52:18.515016] Suspicious process detected: PID=14844, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.8287629525354147%
+[2025-09-20 17:52:18.953168] Suspicious process detected: PID=14884, Name=msedge.exe, CPU=0.0%, MEM=0.12390687129911589%
+[2025-09-20 17:52:19.816670] Suspicious process detected: PID=14952, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.2518766818715994%
+[2025-09-20 17:52:21.109341] Suspicious process detected: PID=15376, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.03229908956941276%
+[2025-09-20 17:52:21.518740] Suspicious process detected: PID=15444, Name=msedge.exe, CPU=0.6%, MEM=1.1098979077906987%
+[2025-09-20 17:52:22.130822] Suspicious process detected: PID=15752, Name=chrome.exe, CPU=0.0%, MEM=0.5062575653079158%
+[2025-09-20 17:52:22.840687] Suspicious process detected: PID=15888, Name=CrossDeviceService.exe, CPU=0.0%, MEM=0.46102861867986156%
+[2025-09-20 17:52:24.076864] Suspicious process detected: PID=16336, Name=powershell.exe, CPU=0.0%, MEM=0.4589588194273913%
+[2025-09-20 17:52:24.785541] Suspicious process detected: PID=16380, Name=WebViewHost.exe, CPU=0.0%, MEM=0.7882613251876938%
+[2025-09-20 17:52:25.721794] Suspicious process detected: PID=16624, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.26953385821057424%
+[2025-09-20 17:52:26.103779] Suspicious process detected: PID=16636, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.01571514247245953%
+[2025-09-20 17:52:32.328108] Suspicious process detected: PID=0, Name=System Idle Process, CPU=1250.8%, MEM=5.110615438198222e-05%
+[2025-09-20 17:52:33.148538] Suspicious process detected: PID=832, Name=python.exe, CPU=48.3%, MEM=0.2646532204670949%
+[2025-09-20 17:52:34.478456] Suspicious process detected: PID=1216, Name=Code.exe, CPU=0.1%, MEM=0.31312740789840504%
+[2025-09-20 17:52:38.758524] Suspicious process detected: PID=2448, Name=msedge.exe, CPU=1.1%, MEM=0.5445360749400205%
+[2025-09-20 17:52:47.113914] Suspicious process detected: PID=4780, Name=chrome.exe, CPU=0.0%, MEM=0.2910495492053887%
+[2025-09-20 17:52:51.521165] Suspicious process detected: PID=5760, Name=Code.exe, CPU=20.3%, MEM=2.367901450980382%
+[2025-09-20 17:52:54.377652] Suspicious process detected: PID=6076, Name=Code.exe, CPU=2.7%, MEM=0.9375168490602728%
+[2025-09-20 17:52:57.634719] Suspicious process detected: PID=6620, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.012853197827068528%
+[2025-09-20 17:52:58.726277] Suspicious process detected: PID=7180, Name=LenovoVantage-(GenericMessagingAddin).exe, CPU=0.0%, MEM=0.03953061041446325%
+[2025-09-20 17:52:59.916574] Suspicious process detected: PID=7304, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.7281093814801007%
+[2025-09-20 17:53:00.225361] Suspicious process detected: PID=7312, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.00012776538595495556%
+[2025-09-20 17:53:01.116102] Suspicious process detected: PID=7576, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.126436625941024%
+[2025-09-20 17:53:03.610238] Suspicious process detected: PID=8800, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.003705196192693711%
+[2025-09-20 17:53:04.335683] Suspicious process detected: PID=8868, Name=chrome.exe, CPU=4.9%, MEM=1.2804391449633734%
+[2025-09-20 17:53:04.714698] Suspicious process detected: PID=8904, Name=SystemSettings.exe, CPU=0.0%, MEM=0.028747211839865%
+[2025-09-20 17:53:05.737396] Suspicious process detected: PID=8992, Name=explorer.exe, CPU=2.8%, MEM=1.6992285270465268%
+[2025-09-20 17:53:06.922860] Suspicious process detected: PID=9288, Name=SenaryAudioApp.exe, CPU=0.0%, MEM=0.44260485002515704%
+[2025-09-20 17:53:07.571240] Suspicious process detected: PID=9304, Name=msedge.exe, CPU=3.7%, MEM=1.4824873263125402%
+[2025-09-20 17:53:08.319756] Suspicious process detected: PID=9792, Name=Code.exe, CPU=2.3%, MEM=1.4056236701220388%
+[2025-09-20 17:53:09.140917] Suspicious process detected: PID=9952, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.6482304621810624%
+[2025-09-20 17:53:09.511028] Suspicious process detected: PID=9968, Name=msedge.exe, CPU=0.5%, MEM=0.3112620332634627%
+[2025-09-20 17:53:11.163507] Suspicious process detected: PID=10600, Name=SearchHost.exe, CPU=0.0%, MEM=0.813558871606775%
+[2025-09-20 17:53:11.536431] Suspicious process detected: PID=10624, Name=StartMenuExperienceHost.exe, CPU=0.0%, MEM=0.8443758826991101%
+[2025-09-20 17:53:11.871491] Suspicious process detected: PID=10748, Name=WidgetBoard.exe, CPU=0.0%, MEM=0.6689795608601472%
+[2025-09-20 17:53:14.559563] Suspicious process detected: PID=11520, Name=PhoneExperienceHost.exe, CPU=0.0%, MEM=1.0612704018962427%
+[2025-09-20 17:53:14.973736] Suspicious process detected: PID=11716, Name=chrome.exe, CPU=12.6%, MEM=1.5911645636058254%
+[2025-09-20 17:53:16.020987] Suspicious process detected: PID=12448, Name=chrome.exe, CPU=0.0%, MEM=0.5349025648390169%
+[2025-09-20 17:53:16.644072] Suspicious process detected: PID=12480, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.25103343032429665%
+[2025-09-20 17:53:16.930143] Suspicious process detected: PID=12716, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.12209260281855552%
+[2025-09-20 17:53:17.361909] Suspicious process detected: PID=12752, Name=LockApp.exe, CPU=0.0%, MEM=0.9549696007817198%
+[2025-09-20 17:53:17.759305] Suspicious process detected: PID=12836, Name=msedge.exe, CPU=0.2%, MEM=2.02030294195133%
+[2025-09-20 17:53:18.375667] Suspicious process detected: PID=13220, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.5507965788518133%
+[2025-09-20 17:53:18.998080] Suspicious process detected: PID=13532, Name=chrome.exe, CPU=0.3%, MEM=0.3050015293516699%
+[2025-09-20 17:53:20.048317] Suspicious process detected: PID=14072, Name=python.exe, CPU=0.0%, MEM=0.0255786302681821%
+[2025-09-20 17:53:20.381350] Suspicious process detected: PID=14092, Name=Code.exe, CPU=0.2%, MEM=2.7200739608266216%
+[2025-09-20 17:53:21.956445] Suspicious process detected: PID=14576, Name=chrome.exe, CPU=0.0%, MEM=0.13609568911921865%
+[2025-09-20 17:53:22.404629] Suspicious process detected: PID=14844, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.8287629525354147%
+[2025-09-20 17:53:22.692249] Suspicious process detected: PID=14884, Name=msedge.exe, CPU=0.0%, MEM=0.12390687129911589%
+[2025-09-20 17:53:23.422199] Suspicious process detected: PID=14952, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.2518766818715994%
+[2025-09-20 17:53:24.650819] Suspicious process detected: PID=15376, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.04364465584221282%
+[2025-09-20 17:53:24.998777] Suspicious process detected: PID=15444, Name=msedge.exe, CPU=0.0%, MEM=1.1098979077906987%
+[2025-09-20 17:53:25.885621] Suspicious process detected: PID=15888, Name=CrossDeviceService.exe, CPU=0.0%, MEM=0.4614119148377264%
+[2025-09-20 17:53:26.850735] Suspicious process detected: PID=16336, Name=powershell.exe, CPU=0.0%, MEM=0.4589588194273913%
+[2025-09-20 17:53:27.402778] Suspicious process detected: PID=16380, Name=WebViewHost.exe, CPU=0.0%, MEM=0.7882868782648847%
+[2025-09-20 17:53:28.249054] Suspicious process detected: PID=16624, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.2695594112877652%
+[2025-09-20 17:53:28.565792] Suspicious process detected: PID=16636, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.015740695549650522%
+[2025-09-20 17:53:29.462237] Process Monitor stopped.
+[2025-09-20 17:54:35.187366] Process Monitor started.
+[2025-09-20 17:54:35.320118] Suspicious process detected: PID=0, Name=System Idle Process, CPU=0.0%, MEM=5.110615438198222e-05%
+[2025-09-20 17:54:36.253128] Suspicious process detected: PID=972, Name=python.exe, CPU=0.0%, MEM=0.25034349724013993%
+[2025-09-20 17:54:37.152315] Suspicious process detected: PID=1216, Name=Code.exe, CPU=0.0%, MEM=0.31345959790188793%
+[2025-09-20 17:54:41.695001] Suspicious process detected: PID=2448, Name=msedge.exe, CPU=0.0%, MEM=0.5364613025476673%
+[2025-09-20 17:54:52.703391] Suspicious process detected: PID=4780, Name=chrome.exe, CPU=0.0%, MEM=0.29112620843696174%
+[2025-09-20 17:54:57.717310] Suspicious process detected: PID=5760, Name=Code.exe, CPU=0.0%, MEM=2.3706867363942%
+[2025-09-20 17:55:00.519337] Suspicious process detected: PID=6076, Name=Code.exe, CPU=0.0%, MEM=0.937133552902408%
+[2025-09-20 17:55:04.155231] Suspicious process detected: PID=6620, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.012980963213023484%
+[2025-09-20 17:55:06.074803] Suspicious process detected: PID=7180, Name=LenovoVantage-(GenericMessagingAddin).exe, CPU=0.0%, MEM=0.03953061041446325%
+[2025-09-20 17:55:07.234603] Suspicious process detected: PID=7304, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.749982815555589%
+[2025-09-20 17:55:07.595625] Suspicious process detected: PID=7312, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.00012776538595495556%
+[2025-09-20 17:55:08.732120] Suspicious process detected: PID=7576, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.13617234835079162%
+[2025-09-20 17:55:11.510142] Suspicious process detected: PID=8800, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.00367964311550272%
+[2025-09-20 17:55:12.217628] Suspicious process detected: PID=8868, Name=chrome.exe, CPU=0.0%, MEM=1.2803624857318006%
+[2025-09-20 17:55:12.648623] Suspicious process detected: PID=8904, Name=SystemSettings.exe, CPU=0.0%, MEM=0.02736734567155148%
+[2025-09-20 17:55:13.451737] Suspicious process detected: PID=8992, Name=explorer.exe, CPU=0.0%, MEM=1.7106763056280907%
+[2025-09-20 17:55:14.939358] Suspicious process detected: PID=9288, Name=SenaryAudioApp.exe, CPU=0.0%, MEM=0.4416849392462814%
+[2025-09-20 17:55:15.858730] Suspicious process detected: PID=9304, Name=msedge.exe, CPU=0.0%, MEM=1.5605519771310181%
+[2025-09-20 17:55:16.877355] Suspicious process detected: PID=9792, Name=Code.exe, CPU=0.0%, MEM=1.4072590670622624%
+[2025-09-20 17:55:17.534889] Suspicious process detected: PID=9952, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.6483837806442084%
+[2025-09-20 17:55:17.869245] Suspicious process detected: PID=9968, Name=msedge.exe, CPU=0.0%, MEM=0.3084511947724537%
+[2025-09-20 17:55:19.452009] Suspicious process detected: PID=10600, Name=SearchHost.exe, CPU=0.0%, MEM=0.813814402378685%
+[2025-09-20 17:55:19.938063] Suspicious process detected: PID=10624, Name=StartMenuExperienceHost.exe, CPU=0.0%, MEM=0.8445803073166381%
+[2025-09-20 17:55:20.444853] Suspicious process detected: PID=10748, Name=WidgetBoard.exe, CPU=0.0%, MEM=0.6890898326094572%
+[2025-09-20 17:55:23.406657] Suspicious process detected: PID=11520, Name=PhoneExperienceHost.exe, CPU=0.0%, MEM=1.1173083001760862%
+[2025-09-20 17:55:23.766631] Suspicious process detected: PID=11716, Name=chrome.exe, CPU=0.0%, MEM=1.581352181964485%
+[2025-09-20 17:55:24.850058] Suspicious process detected: PID=12448, Name=chrome.exe, CPU=0.0%, MEM=0.4891881097443338%
+[2025-09-20 17:55:25.433127] Suspicious process detected: PID=12480, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.2466383010474462%
+[2025-09-20 17:55:25.676907] Suspicious process detected: PID=12716, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.11846406585743478%
+[2025-09-20 17:55:26.382523] Suspicious process detected: PID=12752, Name=LockApp.exe, CPU=0.0%, MEM=0.9549696007817198%
+[2025-09-20 17:55:26.779375] Suspicious process detected: PID=12836, Name=msedge.exe, CPU=0.0%, MEM=2.109559840579462%
+[2025-09-20 17:55:27.030282] Suspicious process detected: PID=13220, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.4880637743479302%
+[2025-09-20 17:55:27.818333] Suspicious process detected: PID=13532, Name=chrome.exe, CPU=0.0%, MEM=0.29733560619437255%
+[2025-09-20 17:55:29.069440] Suspicious process detected: PID=14092, Name=Code.exe, CPU=0.0%, MEM=2.719026284661791%
+[2025-09-20 17:55:30.773179] Suspicious process detected: PID=14576, Name=chrome.exe, CPU=0.0%, MEM=0.12750985518304564%
+[2025-09-20 17:55:31.291146] Suspicious process detected: PID=14844, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.9331472728606134%
+[2025-09-20 17:55:31.615483] Suspicious process detected: PID=14884, Name=msedge.exe, CPU=0.0%, MEM=0.12388131822192489%
+[2025-09-20 17:55:32.579878] Suspicious process detected: PID=14952, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.2426264679284606%
+[2025-09-20 17:55:32.682643] Suspicious process detected: PID=15268, Name=python.exe, CPU=0.0%, MEM=0.025323099496272188%
+[2025-09-20 17:55:33.955230] Suspicious process detected: PID=15376, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.043900186614122726%
+[2025-09-20 17:55:34.296849] Suspicious process detected: PID=15444, Name=msedge.exe, CPU=0.0%, MEM=1.1106133939520466%
+[2025-09-20 17:55:34.960732] Suspicious process detected: PID=15888, Name=CrossDeviceService.exe, CPU=0.0%, MEM=0.4572467632555949%
+[2025-09-20 17:55:35.877248] Suspicious process detected: PID=16336, Name=powershell.exe, CPU=0.0%, MEM=0.32350195723794745%
+[2025-09-20 17:55:36.297070] Suspicious process detected: PID=16380, Name=WebViewHost.exe, CPU=0.0%, MEM=0.7787044743182631%
+[2025-09-20 17:55:37.133800] Suspicious process detected: PID=16624, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.2668763381827111%
+[2025-09-20 17:55:37.417021] Suspicious process detected: PID=16636, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.015740695549650522%
+[2025-09-20 17:55:38.273181] Process Monitor stopped.
+[2025-09-20 18:02:45.697955] Process Monitor started.
+[2025-09-20 18:02:45.834189] Suspicious process detected: PID=0, Name=System Idle Process, CPU=0.0%, MEM=5.110615438198222e-05%
+[2025-09-20 18:02:47.382837] Suspicious process detected: PID=1216, Name=Code.exe, CPU=0.0%, MEM=0.30760794322515095%
+[2025-09-20 18:02:48.398659] Suspicious process detected: PID=1520, Name=python.exe, CPU=0.0%, MEM=0.2541253526644066%
+[2025-09-20 18:02:51.503778] Suspicious process detected: PID=2448, Name=msedge.exe, CPU=0.0%, MEM=0.5658473413173071%
+[2025-09-20 18:02:56.229159] Suspicious process detected: PID=3932, Name=python.exe, CPU=0.0%, MEM=0.02534865257346318%
+[2025-09-20 18:03:00.566924] Suspicious process detected: PID=4780, Name=chrome.exe, CPU=0.0%, MEM=0.26853728820012557%
+[2025-09-20 18:03:05.419723] Suspicious process detected: PID=5760, Name=Code.exe, CPU=0.0%, MEM=2.259479744459007%
+[2025-09-20 18:03:08.598372] Suspicious process detected: PID=6076, Name=Code.exe, CPU=0.0%, MEM=0.8327492325772092%
+[2025-09-20 18:03:11.885500] Suspicious process detected: PID=6620, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.012853197827068528%
+[2025-09-20 18:03:13.402943] Suspicious process detected: PID=7180, Name=LenovoVantage-(GenericMessagingAddin).exe, CPU=0.0%, MEM=0.03953061041446325%
+[2025-09-20 18:03:14.497513] Suspicious process detected: PID=7304, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.7231520845050483%
+[2025-09-20 18:03:14.827209] Suspicious process detected: PID=7312, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.00012776538595495556%
+[2025-09-20 18:03:15.878587] Suspicious process detected: PID=7576, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.13170055984236817%
+[2025-09-20 18:03:18.361240] Suspicious process detected: PID=8800, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.00367964311550272%
+[2025-09-20 18:03:19.348115] Suspicious process detected: PID=8868, Name=chrome.exe, CPU=0.0%, MEM=1.121371239449454%
+[2025-09-20 18:03:20.227876] Suspicious process detected: PID=8904, Name=SystemSettings.exe, CPU=0.0%, MEM=0.021362372531668568%
+[2025-09-20 18:03:21.867862] Suspicious process detected: PID=8992, Name=explorer.exe, CPU=0.0%, MEM=1.5414638284693476%
+[2025-09-20 18:03:23.655120] Suspicious process detected: PID=9288, Name=SenaryAudioApp.exe, CPU=0.0%, MEM=0.4355522007204435%
+[2025-09-20 18:03:24.822780] Suspicious process detected: PID=9304, Name=msedge.exe, CPU=0.0%, MEM=1.61835303773704%
+[2025-09-20 18:03:25.924968] Suspicious process detected: PID=9792, Name=Code.exe, CPU=0.0%, MEM=1.2288219290375715%
+[2025-09-20 18:03:26.908720] Suspicious process detected: PID=9952, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.6355561358943309%
+[2025-09-20 18:03:27.425011] Suspicious process detected: PID=9968, Name=msedge.exe, CPU=0.0%, MEM=0.307480177839196%
+[2025-09-20 18:03:29.609052] Suspicious process detected: PID=10600, Name=SearchHost.exe, CPU=0.0%, MEM=0.7912254821418487%
+[2025-09-20 18:03:30.359723] Suspicious process detected: PID=10624, Name=StartMenuExperienceHost.exe, CPU=0.0%, MEM=0.8163441570205929%
+[2025-09-20 18:03:31.046753] Suspicious process detected: PID=10748, Name=WidgetBoard.exe, CPU=0.0%, MEM=0.6568162961172355%
+[2025-09-20 18:03:34.366050] Suspicious process detected: PID=11520, Name=PhoneExperienceHost.exe, CPU=0.0%, MEM=1.1152385009236159%
+[2025-09-20 18:03:34.863566] Suspicious process detected: PID=11716, Name=chrome.exe, CPU=0.0%, MEM=1.9177584431838826%
+[2025-09-20 18:03:36.329577] Suspicious process detected: PID=12448, Name=chrome.exe, CPU=0.0%, MEM=0.4637883510164887%
+[2025-09-20 18:03:37.041531] Suspicious process detected: PID=12480, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.2460505802720534%
+[2025-09-20 18:03:37.328190] Suspicious process detected: PID=12716, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.11838740662586181%
+[2025-09-20 18:03:37.894551] Suspicious process detected: PID=12752, Name=LockApp.exe, CPU=0.0%, MEM=0.9549696007817198%
+[2025-09-20 18:03:38.289615] Suspicious process detected: PID=12836, Name=msedge.exe, CPU=0.0%, MEM=2.0751142925260058%
+[2025-09-20 18:03:38.658544] Suspicious process detected: PID=13220, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.48793600896197525%
+[2025-09-20 18:03:39.437336] Suspicious process detected: PID=13532, Name=chrome.exe, CPU=0.0%, MEM=0.2962623769523509%
+[2025-09-20 18:03:41.015166] Suspicious process detected: PID=14092, Name=Code.exe, CPU=0.0%, MEM=3.828566449371816%
+[2025-09-20 18:03:43.085826] Suspicious process detected: PID=14576, Name=chrome.exe, CPU=0.0%, MEM=0.12704989979360778%
+[2025-09-20 18:03:43.662437] Suspicious process detected: PID=14844, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.9095873356905195%
+[2025-09-20 18:03:43.946685] Suspicious process detected: PID=14884, Name=msedge.exe, CPU=0.0%, MEM=0.12352357514125102%
+[2025-09-20 18:03:44.800591] Suspicious process detected: PID=14952, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.24260091485126958%
+[2025-09-20 18:03:46.120646] Suspicious process detected: PID=15376, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.044487907389515524%
+[2025-09-20 18:03:46.470432] Suspicious process detected: PID=15444, Name=msedge.exe, CPU=0.0%, MEM=1.1102556508713728%
+[2025-09-20 18:03:47.226140] Suspicious process detected: PID=15888, Name=CrossDeviceService.exe, CPU=0.0%, MEM=0.45734897556435883%
+[2025-09-20 18:03:48.186165] Suspicious process detected: PID=16336, Name=powershell.exe, CPU=0.0%, MEM=0.2868332914688752%
+[2025-09-20 18:03:48.571851] Suspicious process detected: PID=16380, Name=WebViewHost.exe, CPU=0.0%, MEM=0.7769157589148936%
+[2025-09-20 18:03:49.280439] Suspicious process detected: PID=16624, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.2638355219969832%
+[2025-09-20 18:03:49.522432] Suspicious process detected: PID=16636, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.01571514247245953%
+[2025-09-20 18:03:50.686291] Process Monitor stopped.
+[2025-09-20 18:09:11.249281] Process Monitor started.
+[2025-09-20 18:09:11.376525] Suspicious process detected: PID=0, Name=System Idle Process, CPU=0.0%, MEM=5.110615438198222e-05%
+[2025-09-20 18:09:13.257406] Suspicious process detected: PID=1216, Name=Code.exe, CPU=0.0%, MEM=0.30630473628841043%
+[2025-09-20 18:09:26.454848] Suspicious process detected: PID=4780, Name=chrome.exe, CPU=0.0%, MEM=0.2650365166249598%
+[2025-09-20 18:09:31.059801] Suspicious process detected: PID=5760, Name=Code.exe, CPU=0.0%, MEM=2.255263486722493%
+[2025-09-20 18:09:33.961564] Suspicious process detected: PID=6076, Name=Code.exe, CPU=0.0%, MEM=0.8200238001360957%
+[2025-09-20 18:09:37.083942] Suspicious process detected: PID=6620, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.012955410135832493%
+[2025-09-20 18:09:38.342142] Suspicious process detected: PID=7180, Name=LenovoVantage-(GenericMessagingAddin).exe, CPU=0.0%, MEM=0.03825295655491369%
+[2025-09-20 18:09:39.624088] Suspicious process detected: PID=7304, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.7211589444841511%
+[2025-09-20 18:09:39.972015] Suspicious process detected: PID=7312, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.00012776538595495556%
+[2025-09-20 18:09:40.947851] Suspicious process detected: PID=7576, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.13144502907045827%
+[2025-09-20 18:09:42.570420] Suspicious process detected: PID=8496, Name=python.exe, CPU=0.0%, MEM=0.26204680659361385%
+[2025-09-20 18:09:44.218440] Suspicious process detected: PID=8800, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.00367964311550272%
+[2025-09-20 18:09:45.558933] Suspicious process detected: PID=8868, Name=chrome.exe, CPU=0.0%, MEM=1.1275550841296738%
+[2025-09-20 18:09:46.401445] Suspicious process detected: PID=8904, Name=SystemSettings.exe, CPU=0.0%, MEM=0.021362372531668568%
+[2025-09-20 18:09:48.009988] Suspicious process detected: PID=8992, Name=explorer.exe, CPU=0.0%, MEM=1.5105957112226305%
+[2025-09-20 18:09:49.718330] Suspicious process detected: PID=9288, Name=SenaryAudioApp.exe, CPU=0.0%, MEM=0.4328691276153894%
+[2025-09-20 18:09:51.026604] Suspicious process detected: PID=9304, Name=msedge.exe, CPU=0.0%, MEM=1.5733029626493225%
+[2025-09-20 18:09:52.151237] Suspicious process detected: PID=9792, Name=Code.exe, CPU=0.0%, MEM=1.218319614312074%
+[2025-09-20 18:09:53.047607] Suspicious process detected: PID=9952, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.6360671974381507%
+[2025-09-20 18:09:53.440776] Suspicious process detected: PID=9968, Name=msedge.exe, CPU=0.0%, MEM=0.31003548555829513%
+[2025-09-20 18:09:55.135284] Suspicious process detected: PID=10600, Name=SearchHost.exe, CPU=0.0%, MEM=0.7886957274999405%
+[2025-09-20 18:09:55.806890] Suspicious process detected: PID=10624, Name=StartMenuExperienceHost.exe, CPU=0.0%, MEM=0.8224513424692399%
+[2025-09-20 18:09:56.510302] Suspicious process detected: PID=10748, Name=WidgetBoard.exe, CPU=0.0%, MEM=0.6549253684051021%
+[2025-09-20 18:09:58.024909] Suspicious process detected: PID=10960, Name=msedge.exe, CPU=0.0%, MEM=0.5335226986707033%
+[2025-09-20 18:10:00.234756] Suspicious process detected: PID=11520, Name=PhoneExperienceHost.exe, CPU=0.0%, MEM=1.115289607077998%
+[2025-09-20 18:10:00.620568] Suspicious process detected: PID=11716, Name=chrome.exe, CPU=0.0%, MEM=2.0193830311724543%
+[2025-09-20 18:10:01.952828] Suspicious process detected: PID=12448, Name=chrome.exe, CPU=0.0%, MEM=0.44004954230605786%
+[2025-09-20 18:10:02.687839] Suspicious process detected: PID=12480, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.2454117533422786%
+[2025-09-20 18:10:02.791706] Suspicious process detected: PID=12504, Name=python.exe, CPU=0.0%, MEM=0.025297546419081197%
+[2025-09-20 18:10:03.089522] Suspicious process detected: PID=12716, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.11833630047147982%
+[2025-09-20 18:10:03.599353] Suspicious process detected: PID=12752, Name=LockApp.exe, CPU=0.0%, MEM=0.7279560630169548%
+[2025-09-20 18:10:04.131857] Suspicious process detected: PID=12836, Name=msedge.exe, CPU=0.0%, MEM=2.069569274775561%
+[2025-09-20 18:10:04.567324] Suspicious process detected: PID=13220, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.4872971820322004%
+[2025-09-20 18:10:05.407873] Suspicious process detected: PID=13532, Name=chrome.exe, CPU=0.0%, MEM=0.29472919232089145%
+[2025-09-20 18:10:07.225986] Suspicious process detected: PID=14092, Name=Code.exe, CPU=0.0%, MEM=3.636177331200844%
+[2025-09-20 18:10:09.120298] Suspicious process detected: PID=14576, Name=chrome.exe, CPU=0.0%, MEM=0.12717766517956275%
+[2025-09-20 18:10:09.673085] Suspicious process detected: PID=14844, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.9092040395326547%
+[2025-09-20 18:10:09.992479] Suspicious process detected: PID=14884, Name=msedge.exe, CPU=0.0%, MEM=0.1229869605202402%
+[2025-09-20 18:10:10.991266] Suspicious process detected: PID=14952, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.24247314946531465%
+[2025-09-20 18:10:12.521064] Suspicious process detected: PID=15376, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.04811644435063626%
+[2025-09-20 18:10:13.186102] Suspicious process detected: PID=15444, Name=msedge.exe, CPU=0.0%, MEM=1.163329392197061%
+[2025-09-20 18:10:14.244834] Suspicious process detected: PID=15888, Name=CrossDeviceService.exe, CPU=0.0%, MEM=0.4567101486345841%
+[2025-09-20 18:10:15.834494] Suspicious process detected: PID=16336, Name=powershell.exe, CPU=0.0%, MEM=0.28708882224078514%
+[2025-09-20 18:10:16.439155] Suspicious process detected: PID=16380, Name=WebViewHost.exe, CPU=0.0%, MEM=0.7768390996833208%
+[2025-09-20 18:10:17.335630] Suspicious process detected: PID=16624, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.26357999122507325%
+[2025-09-20 18:10:17.620802] Suspicious process detected: PID=16636, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.01571514247245953%
+[2025-09-20 18:10:23.785187] Suspicious process detected: PID=0, Name=System Idle Process, CPU=1226.9%, MEM=5.110615438198222e-05%
+[2025-09-20 18:10:25.882274] Suspicious process detected: PID=1216, Name=Code.exe, CPU=0.0%, MEM=0.3062025239796465%
+[2025-09-20 18:10:40.226158] Suspicious process detected: PID=4780, Name=chrome.exe, CPU=0.0%, MEM=0.2526432741873291%
+[2025-09-20 18:10:45.097703] Suspicious process detected: PID=5760, Name=Code.exe, CPU=5.2%, MEM=2.213841948595897%
+[2025-09-20 18:10:48.299125] Suspicious process detected: PID=6076, Name=Code.exe, CPU=0.5%, MEM=0.7914043536821856%
+[2025-09-20 18:10:51.691135] Suspicious process detected: PID=6620, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.012955410135832493%
+[2025-09-20 18:10:53.078134] Suspicious process detected: PID=7180, Name=LenovoVantage-(GenericMessagingAddin).exe, CPU=0.0%, MEM=0.035109928060421784%
+[2025-09-20 18:10:54.505718] Suspicious process detected: PID=7304, Name=msedgewebview2.exe, CPU=0.1%, MEM=0.7205967767859492%
+[2025-09-20 18:10:54.891571] Suspicious process detected: PID=7312, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.00012776538595495556%
+[2025-09-20 18:10:55.873342] Suspicious process detected: PID=7576, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.13144502907045827%
+[2025-09-20 18:10:57.618737] Suspicious process detected: PID=8496, Name=python.exe, CPU=45.2%, MEM=0.2662119581757454%
+[2025-09-20 18:10:59.427303] Suspicious process detected: PID=8800, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.003705196192693711%
+[2025-09-20 18:11:00.841532] Suspicious process detected: PID=8868, Name=chrome.exe, CPU=3.7%, MEM=1.3210685376970492%
+[2025-09-20 18:11:01.512119] Suspicious process detected: PID=8904, Name=SystemSettings.exe, CPU=0.0%, MEM=0.021362372531668568%
+[2025-09-20 18:11:03.105965] Suspicious process detected: PID=8992, Name=explorer.exe, CPU=2.4%, MEM=1.512026683545326%
+[2025-09-20 18:11:04.549911] Suspicious process detected: PID=9288, Name=SenaryAudioApp.exe, CPU=0.0%, MEM=0.4336612730083101%
+[2025-09-20 18:11:05.822167] Suspicious process detected: PID=9304, Name=msedge.exe, CPU=2.0%, MEM=1.5672979895094399%
+[2025-09-20 18:11:06.752651] Suspicious process detected: PID=9792, Name=Code.exe, CPU=0.4%, MEM=1.2154065635123013%
+[2025-09-20 18:11:07.820356] Suspicious process detected: PID=9952, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.6358627728206228%
+[2025-09-20 18:11:08.240822] Suspicious process detected: PID=9968, Name=msedge.exe, CPU=0.5%, MEM=0.3080934516917798%
+[2025-09-20 18:11:09.836346] Suspicious process detected: PID=10600, Name=SearchHost.exe, CPU=0.1%, MEM=0.7899222752051082%
+[2025-09-20 18:11:10.519842] Suspicious process detected: PID=10624, Name=StartMenuExperienceHost.exe, CPU=0.1%, MEM=0.8238823147919353%
+[2025-09-20 18:11:11.145769] Suspicious process detected: PID=10748, Name=WidgetBoard.exe, CPU=0.0%, MEM=0.6548231560963381%
+[2025-09-20 18:11:12.693072] Suspicious process detected: PID=10960, Name=msedge.exe, CPU=0.7%, MEM=0.5325005755830637%
+[2025-09-20 18:11:15.387493] Suspicious process detected: PID=11520, Name=PhoneExperienceHost.exe, CPU=0.0%, MEM=1.1160050932393457%
+[2025-09-20 18:11:15.898338] Suspicious process detected: PID=11716, Name=chrome.exe, CPU=14.9%, MEM=2.120189920690914%
+[2025-09-20 18:11:16.877501] Suspicious process detected: PID=12448, Name=chrome.exe, CPU=0.0%, MEM=0.44260485002515704%
+[2025-09-20 18:11:17.477914] Suspicious process detected: PID=12480, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.24612723950362636%
+[2025-09-20 18:11:17.581917] Suspicious process detected: PID=12504, Name=python.exe, CPU=0.0%, MEM=0.025297546419081197%
+[2025-09-20 18:11:17.869430] Suspicious process detected: PID=12716, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.11831074739428883%
+[2025-09-20 18:11:18.253710] Suspicious process detected: PID=12752, Name=LockApp.exe, CPU=0.0%, MEM=0.7279560630169548%
+[2025-09-20 18:11:18.619180] Suspicious process detected: PID=12836, Name=msedge.exe, CPU=2.8%, MEM=2.0673461570599447%
+[2025-09-20 18:11:18.991629] Suspicious process detected: PID=13220, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.4872460758778185%
+[2025-09-20 18:11:19.645413] Suspicious process detected: PID=13532, Name=chrome.exe, CPU=0.4%, MEM=0.2933748792297689%
+[2025-09-20 18:11:21.044199] Suspicious process detected: PID=14092, Name=Code.exe, CPU=0.5%, MEM=3.6306834196047806%
+[2025-09-20 18:11:23.002553] Suspicious process detected: PID=14576, Name=chrome.exe, CPU=0.0%, MEM=0.12745874902866366%
+[2025-09-20 18:11:23.449575] Suspicious process detected: PID=14844, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.9091784864554636%
+[2025-09-20 18:11:23.759571] Suspicious process detected: PID=14884, Name=msedge.exe, CPU=0.0%, MEM=0.12283364205709427%
+[2025-09-20 18:11:24.681483] Suspicious process detected: PID=14952, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.24247314946531465%
+[2025-09-20 18:11:25.578045] Suspicious process detected: PID=15376, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.048883036666365995%
+[2025-09-20 18:11:25.980277] Suspicious process detected: PID=15444, Name=msedge.exe, CPU=0.0%, MEM=1.1633038391198702%
+[2025-09-20 18:11:26.736457] Suspicious process detected: PID=15888, Name=CrossDeviceService.exe, CPU=0.0%, MEM=0.45543249477503456%
+[2025-09-20 18:11:28.014373] Suspicious process detected: PID=16336, Name=powershell.exe, CPU=0.0%, MEM=0.2868077383916842%
+[2025-09-20 18:11:28.408868] Suspicious process detected: PID=16380, Name=WebViewHost.exe, CPU=0.0%, MEM=0.7765835689114108%
+[2025-09-20 18:11:29.241654] Suspicious process detected: PID=16624, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.26289005814091654%
+[2025-09-20 18:11:29.577196] Suspicious process detected: PID=16636, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.015740695549650522%
+[2025-09-20 18:11:35.616255] Suspicious process detected: PID=0, Name=System Idle Process, CPU=1265.1%, MEM=5.110615438198222e-05%
+[2025-09-20 18:11:37.248654] Suspicious process detected: PID=1216, Name=Code.exe, CPU=0.0%, MEM=0.3059980993621185%
+[2025-09-20 18:11:44.415144] Suspicious process detected: PID=3332, Name=chrome.exe, CPU=0.0%, MEM=0.4698188772335625%
+[2025-09-20 18:11:50.191539] Suspicious process detected: PID=4780, Name=chrome.exe, CPU=0.0%, MEM=0.2526432741873291%
+[2025-09-20 18:11:54.213451] Suspicious process detected: PID=5760, Name=Code.exe, CPU=13.2%, MEM=2.1997877561408514%
+[2025-09-20 18:11:56.694525] Suspicious process detected: PID=6076, Name=Code.exe, CPU=4.6%, MEM=0.7885935151911766%
+[2025-09-20 18:11:59.423220] Suspicious process detected: PID=6620, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.012980963213023484%
+[2025-09-20 18:12:00.387492] Suspicious process detected: PID=7180, Name=LenovoVantage-(GenericMessagingAddin).exe, CPU=0.0%, MEM=0.035109928060421784%
+[2025-09-20 18:12:01.218282] Suspicious process detected: PID=7304, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.7204690113999943%
+[2025-09-20 18:12:01.500332] Suspicious process detected: PID=7312, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.00012776538595495556%
+[2025-09-20 18:12:02.230913] Suspicious process detected: PID=7576, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.13144502907045827%
+[2025-09-20 18:12:03.634074] Suspicious process detected: PID=8496, Name=python.exe, CPU=42.8%, MEM=0.26743850588091295%
+[2025-09-20 18:12:04.852686] Suspicious process detected: PID=8800, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.00367964311550272%
+[2025-09-20 18:12:05.441966] Suspicious process detected: PID=8868, Name=chrome.exe, CPU=2.7%, MEM=1.3370903170958008%
+[2025-09-20 18:12:05.946932] Suspicious process detected: PID=8904, Name=SystemSettings.exe, CPU=0.0%, MEM=0.021362372531668568%
+[2025-09-20 18:12:06.642049] Suspicious process detected: PID=8992, Name=explorer.exe, CPU=0.7%, MEM=1.511668940464652%
+[2025-09-20 18:12:07.876512] Suspicious process detected: PID=9288, Name=SenaryAudioApp.exe, CPU=0.0%, MEM=0.43363571993111916%
+[2025-09-20 18:12:08.705389] Suspicious process detected: PID=9304, Name=msedge.exe, CPU=0.7%, MEM=1.5671957772006757%
+[2025-09-20 18:12:09.439247] Suspicious process detected: PID=9792, Name=Code.exe, CPU=1.9%, MEM=1.2168886419893787%
+[2025-09-20 18:12:10.155018] Suspicious process detected: PID=9952, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.6358627728206228%
+[2025-09-20 18:12:10.460305] Suspicious process detected: PID=9968, Name=msedge.exe, CPU=0.2%, MEM=0.3079656863058249%
+[2025-09-20 18:12:11.733231] Suspicious process detected: PID=10600, Name=SearchHost.exe, CPU=0.0%, MEM=0.7899222752051082%
+[2025-09-20 18:12:12.193583] Suspicious process detected: PID=10624, Name=StartMenuExperienceHost.exe, CPU=0.0%, MEM=0.8237801024831715%
+[2025-09-20 18:12:12.676169] Suspicious process detected: PID=10748, Name=WidgetBoard.exe, CPU=0.0%, MEM=0.6548231560963381%
+[2025-09-20 18:12:13.867882] Suspicious process detected: PID=10960, Name=msedge.exe, CPU=0.0%, MEM=0.5325261286602547%
+[2025-09-20 18:12:15.577004] Suspicious process detected: PID=11520, Name=PhoneExperienceHost.exe, CPU=0.0%, MEM=1.1160306463165368%
+[2025-09-20 18:12:15.966336] Suspicious process detected: PID=11716, Name=chrome.exe, CPU=0.8%, MEM=1.8856637782319978%
+[2025-09-20 18:12:16.976469] Suspicious process detected: PID=12448, Name=chrome.exe, CPU=0.0%, MEM=0.44263040310234797%
+[2025-09-20 18:12:17.588922] Suspicious process detected: PID=12480, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.24612723950362636%
+[2025-09-20 18:12:17.692260] Suspicious process detected: PID=12504, Name=python.exe, CPU=0.0%, MEM=0.025323099496272188%
+[2025-09-20 18:12:17.969239] Suspicious process detected: PID=12716, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.11831074739428883%
+[2025-09-20 18:12:18.505369] Suspicious process detected: PID=12752, Name=LockApp.exe, CPU=0.0%, MEM=0.7279560630169548%
+[2025-09-20 18:12:18.783242] Suspicious process detected: PID=12836, Name=msedge.exe, CPU=0.3%, MEM=2.0681894086072474%
+[2025-09-20 18:12:19.188972] Suspicious process detected: PID=13220, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.4872716289550095%
+[2025-09-20 18:12:19.851785] Suspicious process detected: PID=13532, Name=chrome.exe, CPU=0.3%, MEM=0.29324711384381397%
+[2025-09-20 18:12:21.409669] Suspicious process detected: PID=14092, Name=Code.exe, CPU=0.4%, MEM=3.630990056531073%
+[2025-09-20 18:12:23.159734] Suspicious process detected: PID=14576, Name=chrome.exe, CPU=0.0%, MEM=0.12750985518304564%
+[2025-09-20 18:12:23.654406] Suspicious process detected: PID=14844, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.9091529333782726%
+[2025-09-20 18:12:23.927600] Suspicious process detected: PID=14884, Name=msedge.exe, CPU=0.0%, MEM=0.12283364205709427%
+[2025-09-20 18:12:24.764604] Suspicious process detected: PID=14952, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.24247314946531465%
+[2025-09-20 18:12:25.728068] Suspicious process detected: PID=15376, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.04898524897512996%
+[2025-09-20 18:12:26.152299] Suspicious process detected: PID=15444, Name=msedge.exe, CPU=0.7%, MEM=1.1028452584859854%
+[2025-09-20 18:12:26.761044] Suspicious process detected: PID=15888, Name=CrossDeviceService.exe, CPU=0.0%, MEM=0.4551258578487426%
+[2025-09-20 18:12:27.748656] Suspicious process detected: PID=16336, Name=powershell.exe, CPU=0.1%, MEM=0.2911517615141527%
+[2025-09-20 18:12:28.126481] Suspicious process detected: PID=16380, Name=WebViewHost.exe, CPU=0.0%, MEM=0.7765835689114108%
+[2025-09-20 18:12:29.004464] Suspicious process detected: PID=16624, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.26289005814091654%
+[2025-09-20 18:12:29.290361] Suspicious process detected: PID=16636, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.015740695549650522%
+[2025-09-20 18:12:30.285354] Process Monitor stopped.
+[2025-09-20 18:33:16.608720] Process Monitor started.
+[2025-09-20 18:33:16.739400] Suspicious process: PID=0, Name=System Idle Process, CPU=0.0%, MEM=5.110615438198222e-05%
+[2025-09-20 18:33:18.236637] Suspicious process: PID=1216, Name=Code.exe, CPU=0.0%, MEM=0.30541037858672576%
+[2025-09-20 18:33:26.023828] Suspicious process: PID=3792, Name=python.exe, CPU=0.0%, MEM=0.025374205650654173%
+[2025-09-20 18:33:33.431403] Suspicious process: PID=5760, Name=Code.exe, CPU=0.0%, MEM=2.344315960733097%
+[2025-09-20 18:33:35.863162] Suspicious process: PID=6076, Name=Code.exe, CPU=0.0%, MEM=0.8238567617147443%
+[2025-09-20 18:33:38.204411] Suspicious process: PID=6620, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.02877276491705599%
+[2025-09-20 18:33:39.228299] Suspicious process: PID=7180, Name=LenovoVantage-(GenericMessagingAddin).exe, CPU=0.0%, MEM=0.0379463196286218%
+[2025-09-20 18:33:40.074072] Suspicious process: PID=7304, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.7222832798805547%
+[2025-09-20 18:33:40.369615] Suspicious process: PID=7312, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.010272337030778426%
+[2025-09-20 18:33:41.090431] Suspicious process: PID=7576, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.13241604600371593%
+[2025-09-20 18:33:43.539209] Suspicious process: PID=8800, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.013773108605944209%
+[2025-09-20 18:33:44.363713] Suspicious process: PID=8904, Name=SystemSettings.exe, CPU=0.0%, MEM=0.022972216394701008%
+[2025-09-20 18:33:45.226286] Suspicious process: PID=8992, Name=explorer.exe, CPU=0.0%, MEM=1.9234056732430918%
+[2025-09-20 18:33:46.583045] Suspicious process: PID=9288, Name=SenaryAudioApp.exe, CPU=0.0%, MEM=0.433967909934602%
+[2025-09-20 18:33:47.403331] Suspicious process: PID=9304, Name=msedge.exe, CPU=0.0%, MEM=1.6847910384336169%
+[2025-09-20 18:33:48.182271] Suspicious process: PID=9792, Name=Code.exe, CPU=0.0%, MEM=1.2316072144513894%
+[2025-09-20 18:33:48.887812] Suspicious process: PID=9952, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.6420210644236517%
+[2025-09-20 18:33:49.283740] Suspicious process: PID=9968, Name=msedge.exe, CPU=0.0%, MEM=0.3107254186424519%
+[2025-09-20 18:33:51.052240] Suspicious process: PID=10600, Name=SearchHost.exe, CPU=0.0%, MEM=0.7929119852364542%
+[2025-09-20 18:33:51.655076] Suspicious process: PID=10624, Name=StartMenuExperienceHost.exe, CPU=0.0%, MEM=0.8260032201987877%
+[2025-09-20 18:33:52.270357] Suspicious process: PID=10748, Name=WidgetBoard.exe, CPU=0.0%, MEM=0.6646099846604877%
+[2025-09-20 18:33:55.458076] Suspicious process: PID=11520, Name=PhoneExperienceHost.exe, CPU=0.0%, MEM=1.1186115071128269%
+[2025-09-20 18:33:57.493556] Suspicious process: PID=12480, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.2504457095489038%
+[2025-09-20 18:33:57.863471] Suspicious process: PID=12716, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.12224592128170146%
+[2025-09-20 18:33:58.560257] Suspicious process: PID=12752, Name=LockApp.exe, CPU=0.0%, MEM=0.7279560630169548%
+[2025-09-20 18:33:59.207314] Suspicious process: PID=12836, Name=msedge.exe, CPU=0.0%, MEM=3.3810043023716068%
+[2025-09-20 18:33:59.700121] Suspicious process: PID=13220, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.4875271597269194%
+[2025-09-20 18:34:01.691022] Suspicious process: PID=14092, Name=Code.exe, CPU=0.0%, MEM=3.5201919138309354%
+[2025-09-20 18:34:03.502325] Suspicious process: PID=14844, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.942423039880943%
+[2025-09-20 18:34:03.824501] Suspicious process: PID=14884, Name=msedge.exe, CPU=0.0%, MEM=0.12480122900080058%
+[2025-09-20 18:34:04.982600] Suspicious process: PID=14952, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.24244759638812363%
+[2025-09-20 18:34:06.169986] Suspicious process: PID=15376, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.07075647074185439%
+[2025-09-20 18:34:06.756303] Suspicious process: PID=15444, Name=msedge.exe, CPU=0.0%, MEM=1.3062477529262746%
+[2025-09-20 18:34:07.754159] Suspicious process: PID=15888, Name=CrossDeviceService.exe, CPU=0.0%, MEM=0.45162508627357684%
+[2025-09-20 18:34:08.914611] Suspicious process: PID=16336, Name=powershell.exe, CPU=0.0%, MEM=0.29383483461920673%
+[2025-09-20 18:34:09.717046] Suspicious process: PID=16380, Name=WebViewHost.exe, CPU=0.0%, MEM=0.776200272753546%
+[2025-09-20 18:34:10.832664] Suspicious process: PID=16624, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.2638355219969832%
+[2025-09-20 18:34:11.157351] Suspicious process: PID=16636, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.024505401026160476%
+[2025-09-20 18:34:12.462220] Suspicious process: PID=17156, Name=python.exe, CPU=0.0%, MEM=0.2608713650428282%
+[2025-09-20 18:34:17.620498] Suspicious process: PID=0, Name=System Idle Process, CPU=1181.6%, MEM=5.110615438198222e-05%
+[2025-09-20 18:34:19.178304] Suspicious process: PID=1216, Name=Code.exe, CPU=0.0%, MEM=0.30760794322515095%
+[2025-09-20 18:34:27.221090] Suspicious process: PID=3792, Name=python.exe, CPU=0.0%, MEM=0.02539975872784516%
+[2025-09-20 18:34:27.895219] Suspicious process: PID=3932, Name=msedge.exe, CPU=6.3%, MEM=0.6358883258978137%
+[2025-09-20 18:34:35.234365] Suspicious process: PID=5760, Name=Code.exe, CPU=19.3%, MEM=2.3379276914353495%
+[2025-09-20 18:34:38.321567] Suspicious process: PID=6076, Name=Code.exe, CPU=3.0%, MEM=0.8287629525354147%
+[2025-09-20 18:34:41.574185] Suspicious process: PID=6620, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.03168581571682898%
+[2025-09-20 18:34:42.840863] Suspicious process: PID=7180, Name=LenovoVantage-(GenericMessagingAddin).exe, CPU=0.0%, MEM=0.04152375043536055%
+[2025-09-20 18:34:43.919909] Suspicious process: PID=7304, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.7231265314278574%
+[2025-09-20 18:34:44.220212] Suspicious process: PID=7312, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.010272337030778426%
+[2025-09-20 18:34:45.401694] Suspicious process: PID=7576, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.13241604600371593%
+[2025-09-20 18:34:48.286473] Suspicious process: PID=8800, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.013773108605944209%
+[2025-09-20 18:34:49.308307] Suspicious process: PID=8904, Name=SystemSettings.exe, CPU=0.0%, MEM=0.022972216394701008%
+[2025-09-20 18:34:50.770174] Suspicious process: PID=8992, Name=explorer.exe, CPU=0.8%, MEM=1.9265742548147748%
+[2025-09-20 18:34:52.319755] Suspicious process: PID=9288, Name=SenaryAudioApp.exe, CPU=0.0%, MEM=0.433942356857411%
+[2025-09-20 18:34:53.678782] Suspicious process: PID=9304, Name=msedge.exe, CPU=6.7%, MEM=1.683973339963505%
+[2025-09-20 18:34:54.748698] Suspicious process: PID=9792, Name=Code.exe, CPU=1.3%, MEM=1.2324249129215012%
+[2025-09-20 18:34:55.711777] Suspicious process: PID=9952, Name=msedgewebview2.exe, CPU=0.1%, MEM=0.6521656360684751%
+[2025-09-20 18:34:56.190232] Suspicious process: PID=9968, Name=msedge.exe, CPU=0.4%, MEM=0.30886004400750955%
+[2025-09-20 18:34:58.178076] Suspicious process: PID=10600, Name=SearchHost.exe, CPU=0.0%, MEM=0.7929119852364542%
+[2025-09-20 18:34:58.859444] Suspicious process: PID=10624, Name=StartMenuExperienceHost.exe, CPU=0.0%, MEM=0.8265142817426074%
+[2025-09-20 18:34:59.706425] Suspicious process: PID=10748, Name=WidgetBoard.exe, CPU=0.0%, MEM=0.6650954931271166%
+[2025-09-20 18:35:03.295679] Suspicious process: PID=11520, Name=PhoneExperienceHost.exe, CPU=0.0%, MEM=1.115289607077998%
+[2025-09-20 18:35:05.328804] Suspicious process: PID=12480, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.24929582107530926%
+[2025-09-20 18:35:05.722257] Suspicious process: PID=12716, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.12224592128170146%
+[2025-09-20 18:35:06.491583] Suspicious process: PID=12752, Name=LockApp.exe, CPU=0.0%, MEM=0.7279560630169548%
+[2025-09-20 18:35:06.980620] Suspicious process: PID=12836, Name=msedge.exe, CPU=0.3%, MEM=3.336260864210181%
+[2025-09-20 18:35:07.339951] Suspicious process: PID=13220, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.48750160664972836%
+[2025-09-20 18:35:09.335005] Suspicious process: PID=14092, Name=Code.exe, CPU=1.3%, MEM=3.5280622616057604%
+[2025-09-20 18:35:11.610231] Suspicious process: PID=14844, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.9714002294155271%
+[2025-09-20 18:35:11.940156] Suspicious process: PID=14884, Name=msedge.exe, CPU=0.0%, MEM=0.12398353053068886%
+[2025-09-20 18:35:13.030995] Suspicious process: PID=14952, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.2428819987003705%
+[2025-09-20 18:35:14.253534] Suspicious process: PID=15376, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.07121642613129223%
+[2025-09-20 18:35:14.666502] Suspicious process: PID=15444, Name=msedge.exe, CPU=1.0%, MEM=1.1880136647635586%
+[2025-09-20 18:35:15.252724] Suspicious process: PID=15888, Name=CrossDeviceService.exe, CPU=0.0%, MEM=0.45162508627357684%
+[2025-09-20 18:35:16.055830] Suspicious process: PID=16336, Name=powershell.exe, CPU=0.1%, MEM=0.29393704692797074%
+[2025-09-20 18:35:16.570976] Suspicious process: PID=16380, Name=WebViewHost.exe, CPU=0.1%, MEM=0.7782445189288253%
+[2025-09-20 18:35:17.422724] Suspicious process: PID=16624, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.26340111968473634%
+[2025-09-20 18:35:17.686926] Suspicious process: PID=16636, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.024479847948969482%
+[2025-09-20 18:35:18.782815] Suspicious process: PID=17156, Name=python.exe, CPU=42.1%, MEM=0.28729324685831303%
+[2025-09-20 18:35:23.931016] Suspicious process: PID=0, Name=System Idle Process, CPU=1224.3%, MEM=5.110615438198222e-05%
+[2025-09-20 18:35:33.261991] Suspicious process: PID=3792, Name=python.exe, CPU=0.0%, MEM=0.025297546419081197%
+[2025-09-20 18:35:34.003421] Suspicious process: PID=3932, Name=msedge.exe, CPU=9.0%, MEM=0.6515779152930823%
+[2025-09-20 18:35:41.189370] Suspicious process: PID=5760, Name=Code.exe, CPU=18.8%, MEM=2.343038306873548%
+[2025-09-20 18:35:43.503027] Suspicious process: PID=6076, Name=Code.exe, CPU=3.9%, MEM=0.8289162709985606%
+[2025-09-20 18:35:46.208202] Suspicious process: PID=6620, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.03145583802211006%
+[2025-09-20 18:35:47.169739] Suspicious process: PID=7180, Name=LenovoVantage-(GenericMessagingAddin).exe, CPU=0.0%, MEM=0.041089348123113704%
+[2025-09-20 18:35:48.515619] Suspicious process: PID=7304, Name=msedgewebview2.exe, CPU=0.2%, MEM=0.730128074578189%
+[2025-09-20 18:35:48.877703] Suspicious process: PID=7312, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.011882180893810866%
+[2025-09-20 18:35:49.921646] Suspicious process: PID=7576, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.1324927052352889%
+[2025-09-20 18:35:51.912052] Suspicious process: PID=8564, Name=msedge.exe, CPU=0.0%, MEM=0.6076777286789595%
+[2025-09-20 18:35:52.803785] Suspicious process: PID=8800, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.014948550156729799%
+[2025-09-20 18:35:53.757558] Suspicious process: PID=8904, Name=SystemSettings.exe, CPU=0.0%, MEM=0.022972216394701008%
+[2025-09-20 18:35:55.973792] Suspicious process: PID=8992, Name=explorer.exe, CPU=1.8%, MEM=1.9265742548147748%
+[2025-09-20 18:35:57.663244] Suspicious process: PID=9288, Name=SenaryAudioApp.exe, CPU=0.0%, MEM=0.43345684839078225%
+[2025-09-20 18:35:59.106645] Suspicious process: PID=9304, Name=msedge.exe, CPU=10.3%, MEM=1.6919970062014764%
+[2025-09-20 18:36:00.056107] Suspicious process: PID=9792, Name=Code.exe, CPU=0.9%, MEM=1.232731549847793%
+[2025-09-20 18:36:01.271420] Suspicious process: PID=9952, Name=msedgewebview2.exe, CPU=0.1%, MEM=0.6520378706825201%
+[2025-09-20 18:36:01.867835] Suspicious process: PID=9968, Name=msedge.exe, CPU=0.9%, MEM=0.3077612616882969%
+[2025-09-20 18:36:04.061880] Suspicious process: PID=10600, Name=SearchHost.exe, CPU=0.0%, MEM=0.7929119852364542%
+[2025-09-20 18:36:04.815772] Suspicious process: PID=10624, Name=StartMenuExperienceHost.exe, CPU=0.0%, MEM=0.8265398348197984%
+[2025-09-20 18:36:05.671730] Suspicious process: PID=10748, Name=WidgetBoard.exe, CPU=0.0%, MEM=0.6650954931271166%
+[2025-09-20 18:36:08.881672] Suspicious process: PID=11520, Name=PhoneExperienceHost.exe, CPU=0.0%, MEM=1.1148040986113692%
+[2025-09-20 18:36:10.777991] Suspicious process: PID=12480, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.24909139645778133%
+[2025-09-20 18:36:11.132732] Suspicious process: PID=12716, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.12211815589574651%
+[2025-09-20 18:36:11.917457] Suspicious process: PID=12752, Name=LockApp.exe, CPU=0.0%, MEM=0.7279560630169548%
+[2025-09-20 18:36:12.556490] Suspicious process: PID=12836, Name=msedge.exe, CPU=7.8%, MEM=2.3405852114632126%
+[2025-09-20 18:36:12.966392] Suspicious process: PID=13220, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.4875527128041104%
+[2025-09-20 18:36:14.956478] Suspicious process: PID=14092, Name=Code.exe, CPU=0.5%, MEM=3.527244563135649%
+[2025-09-20 18:36:17.303563] Suspicious process: PID=14844, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.9435473752773467%
+[2025-09-20 18:36:17.639202] Suspicious process: PID=14884, Name=msedge.exe, CPU=0.0%, MEM=0.12385576514473391%
+[2025-09-20 18:36:18.615699] Suspicious process: PID=14952, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.24277978639160652%
+[2025-09-20 18:36:19.669823] Suspicious process: PID=15376, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.07121642613129223%
+[2025-09-20 18:36:20.090106] Suspicious process: PID=15444, Name=msedge.exe, CPU=0.9%, MEM=1.106473795447106%
+[2025-09-20 18:36:20.732027] Suspicious process: PID=15888, Name=CrossDeviceService.exe, CPU=0.0%, MEM=0.45172729858234084%
+[2025-09-20 18:36:21.583700] Suspicious process: PID=16336, Name=powershell.exe, CPU=0.0%, MEM=0.29388594077358876%
+[2025-09-20 18:36:22.407661] Suspicious process: PID=16380, Name=WebViewHost.exe, CPU=0.0%, MEM=0.7771712896868036%
+[2025-09-20 18:36:23.403850] Suspicious process: PID=16624, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.2633244604531634%
+[2025-09-20 18:36:23.673428] Suspicious process: PID=16636, Name=msedgewebview2.exe, CPU=0.0%, MEM=0.0255786302681821%
+[2025-09-20 18:36:24.684484] Suspicious process: PID=17156, Name=python.exe, CPU=41.9%, MEM=0.28844313533190763%
+[2025-09-20 18:36:24.687631] Process Monitor stopped.

@@ -1,0 +1,17 @@
+# Python virtual environment
+venv/
+
+# Python cache files
+__pycache__/
+*.pyc
+
+# Logs
+*.log
+
+# Backup and snapshot folders
+backup_snapshots/
+snapshot_zips/
+
+# Monitoring logs
+process_logs/
+network_logs/

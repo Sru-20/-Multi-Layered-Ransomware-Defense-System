@@ -1,0 +1,539 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ransomware IDS Dashboard</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <style>
+        :root {
+            --primary-dark: #0d1117;
+            --card-dark: #161b22;
+            --accent-blue: #388bfd;
+            --accent-red: #ff7b72;
+            --accent-green: #3fb950;
+            --accent-yellow: #d29922;
+            --text-primary: #e6edf3;
+            --text-secondary: #7d8590;
+        }
+        
+        body {
+            background-color: var(--primary-dark);
+            color: var(--text-primary);
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+            padding: 20px;
+        }
+        
+        .dashboard-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 20px;
+            padding-bottom: 15px;
+            border-bottom: 1px solid #30363d;
+        }
+        
+        .card {
+            background-color: var(--card-dark);
+            border: 1px solid #30363d;
+            border-radius: 6px;
+            margin-bottom: 20px;
+            height: 100%;
+        }
+        
+        .card-header {
+            background-color: rgba(1, 4, 9, 0.3);
+            border-bottom: 1px solid #30363d;
+            font-weight: 600;
+            padding: 12px 16px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        
+        .stat-card {
+            text-align: center;
+            padding: 15px;
+        }
+        
+        .stat-number {
+            font-size: 2rem;
+            font-weight: 600;
+            margin: 8px 0;
+        }
+        
+        .stat-title {
+            color: var(--text-secondary);
+            font-size: 0.85rem;
+        }
+        
+        .event-list {
+            max-height: 300px;
+            overflow-y: auto;
+            padding: 10px;
+        }
+        
+        .event-item {
+            background: rgba(255, 255, 255, 0.03);
+            border-left: 3px solid;
+            padding: 10px 12px;
+            margin-bottom: 8px;
+            border-radius: 4px;
+            font-size: 0.9rem;
+        }
+        
+        .event-file {
+            border-left-color: var(--accent-green);
+        }
+        
+        .event-network {
+            border-left-color: var(--accent-blue);
+        }
+        
+        .event-process {
+            border-left-color: var(--accent-red);
+        }
+        
+        .event-time {
+            font-size: 0.75rem;
+            color: var(--text-primary);
+            margin-top: 3px;
+        }
+        
+        .btn-action {
+            background: rgba(56, 139, 253, 0.15);
+            border: 1px solid rgba(56, 139, 253, 0.4);
+            color: var(--accent-blue);
+            border-radius: 4px;
+            padding: 4px 8px;
+            font-size: 0.8rem;
+        }
+        
+        .btn-action:hover {
+            background: rgba(56, 139, 253, 0.25);
+        }
+        
+        .chart-container {
+            height: 200px;
+        }
+        
+        .status-indicator {
+            display: inline-block;
+            width: 10px;
+            height: 10px;
+            border-radius: 50%;
+            margin-right: 8px;
+        }
+        
+        .status-online {
+            background-color: var(--accent-green);
+        }
+        
+        .status-offline {
+            background-color: var(--accent-red);
+        }
+        
+        /* Scrollbar styling */
+        ::-webkit-scrollbar {
+            width: 6px;
+        }
+        
+        ::-webkit-scrollbar-track {
+            background: rgba(255, 255, 255, 0.05);
+        }
+        
+        ::-webkit-scrollbar-thumb {
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 3px;
+        }
+        
+        .toast {
+            position: fixed;
+            top: 20px;
+            right: 20px;
+            z-index: 9999;
+        }
+    </style>
+</head>
+<body>
+    <div class="dashboard-header">
+        <h1><i class="fas fa-shield-alt me-2"></i>Ransomware IDS Dashboard</h1>
+        <div>
+            <span class="status-indicator status-online" id="statusIndicator"></span>
+            <span id="connectionStatus">Connected</span>
+            <span class="ms-3 text-muted" id="lastUpdated">Last updated: Just now</span>
+        </div>
+    </div>
+
+    <div class="container-fluid">
+        <!-- Stats Overview -->
+        <div class="row mb-4">
+            <div class="col-md-3 col-sm-6 mb-3">
+                <div class="card stat-card">
+                    <div class="stat-title"><i class="fas fa-file me-1"></i> File Events</div>
+                    <div class="stat-number text-success" id="fileCount">0</div>
+                </div>
+            </div>
+            <div class="col-md-3 col-sm-6 mb-3">
+                <div class="card stat-card">
+                    <div class="stat-title"><i class="fas fa-network-wired me-1"></i> Network Events</div>
+                    <div class="stat-number text-primary" id="networkCount">0</div>
+                </div>
+            </div>
+            <div class="col-md-3 col-sm-6 mb-3">
+                <div class="card stat-card">
+                    <div class="stat-title"><i class="fas fa-microchip me-1"></i> Process Events</div>
+                    <div class="stat-number text-danger" id="processCount">0</div>
+                </div>
+            </div>
+            <div class="col-md-3 col-sm-6 mb-3">
+                <div class="card stat-card">
+                    <div class="stat-title"><i class="fas fa-exclamation-triangle me-1"></i> Alerts</div>
+                    <div class="stat-number text-warning" id="alertCount">0</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Main Content -->
+        <div class="row">
+            <!-- File Events -->
+            <div class="col-lg-4 col-md-6">
+                <div class="card">
+                    <div class="card-header">
+                        <span><i class="fas fa-file me-2"></i>File Events</span>
+                        <span class="badge bg-success" id="fileBadge">0</span>
+                    </div>
+                    <div class="card-body p-0">
+                        <div class="event-list" id="file-events">
+                            <div class="text-center text-muted py-4">Loading file events...</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Network Events -->
+            <div class="col-lg-4 col-md-6">
+                <div class="card">
+                    <div class="card-header">
+                        <span><i class="fas fa-network-wired me-2"></i>Network Events</span>
+                        <span class="badge bg-primary" id="networkBadge">0</span>
+                    </div>
+                    <div class="card-body p-0">
+                        <div class="event-list" id="network-events">
+                            <div class="text-center text-muted py-4">Loading network events...</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Process Events -->
+            <div class="col-lg-4 col-md-6">
+                <div class="card">
+                    <div class="card-header">
+                        <span><i class="fas fa-microchip me-2"></i>Suspicious Processes</span>
+                        <span class="badge bg-danger" id="processBadge">0</span>
+                    </div>
+                    <div class="card-body p-0">
+                        <div class="event-list" id="process-events">
+                            <div class="text-center text-muted py-4">Loading process events...</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Actions Panel -->
+        <div class="row mt-4">
+            <div class="col-lg-6">
+                <div class="card">
+                    <div class="card-header">
+                        <i class="fas fa-bolt me-2"></i>Quick Actions
+                    </div>
+                    <div class="card-body">
+                        <div class="row">
+                            <div class="col-md-6 mb-3">
+                                <label class="form-label">Kill Process by PID</label>
+                                <div class="input-group">
+                                    <input type="number" class="form-control bg-dark text-light border-dark" id="pidInput" placeholder="Process ID">
+                                    <button class="btn btn-danger" onclick="killProcess()">Kill</button>
+                                </div>
+                            </div>
+                            <div class="col-md-6 mb-3">
+                                <label class="form-label">Block IP Address</label>
+                                <div class="input-group">
+                                    <input type="text" class="form-control bg-dark text-light border-dark" id="ipInput" placeholder="IP Address">
+                                    <button class="btn btn-warning" onclick="blockIP()">Block</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-6">
+                <div class="card">
+                    <div class="card-header">
+                        <i class="fas fa-chart-line me-2"></i>Activity Monitor
+                    </div>
+                    <div class="card-body">
+                        <div class="chart-container">
+                            <canvas id="activityChart"></canvas>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Toast for notifications -->
+    <div class="toast" id="actionToast" role="alert" aria-live="assertive" aria-atomic="true">
+        <div class="toast-header">
+            <strong class="me-auto" id="toastTitle">Notification</strong>
+            <button type="button" class="btn-close" data-bs-dismiss="toast" aria-label="Close"></button>
+        </div>
+        <div class="toast-body" id="toastMessage">
+            Action completed successfully.
+        </div>
+    </div>
+
+    <script src="https://code.jquery.com/jquery-3.6.4.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script>
+    // Initialize activity chart
+    const activityCtx = document.getElementById('activityChart').getContext('2d');
+    const activityChart = new Chart(activityCtx, {
+        type: 'line',
+        data: {
+            labels: [],
+            datasets: [
+                {
+                    label: 'File Events',
+                    data: [],
+                    borderColor: '#3fb950',
+                    backgroundColor: 'rgba(63, 185, 80, 0.1)',
+                    tension: 0.3,
+                    borderWidth: 2
+                },
+                {
+                    label: 'Network Events',
+                    data: [],
+                    borderColor: '#388bfd',
+                    backgroundColor: 'rgba(56, 139, 253, 0.1)',
+                    tension: 0.3,
+                    borderWidth: 2
+                },
+                {
+                    label: 'Process Events',
+                    data: [],
+                    borderColor: '#ff7b72',
+                    backgroundColor: 'rgba(255, 123, 114, 0.1)',
+                    tension: 0.3,
+                    borderWidth: 2
+                }
+            ]
+        },
+        options: {
+            responsive: true,
+            maintainAspectRatio: false,
+            plugins: {
+                legend: {
+                    position: 'top',
+                    labels: {
+                        color: '#e6edf3'
+                    }
+                }
+            },
+            scales: {
+                x: {
+                    grid: {
+                        color: 'rgba(255, 255, 255, 0.05)'
+                    },
+                    ticks: {
+                        color: '#7d8590'
+                    }
+                },
+                y: {
+                    beginAtZero: true,
+                    grid: {
+                        color: 'rgba(255, 255, 255, 0.05)'
+                    },
+                    ticks: {
+                        color: '#7d8590'
+                    }
+                }
+            }
+        }
+    });
+
+    // Store event history for charts
+    const eventHistory = {
+        timestamps: [],
+        fileCounts: [],
+        networkCounts: [],
+        processCounts: []
+    };
+
+    // Show toast notification
+    function showToast(title, message, type = 'info') {
+        $('#toastTitle').text(title);
+        $('#toastMessage').text(message);
+        $('#actionToast').removeClass('bg-info bg-success bg-danger bg-warning');
+        
+        if (type === 'success') {
+            $('#actionToast').addClass('bg-success text-white');
+        } else if (type === 'error') {
+            $('#actionToast').addClass('bg-danger text-white');
+        } else if (type === 'warning') {
+            $('#actionToast').addClass('bg-warning text-dark');
+        } else {
+            $('#actionToast').addClass('bg-info text-white');
+        }
+        
+        const toast = new bootstrap.Toast($('#actionToast')[0]);
+        toast.show();
+    }
+
+    // Render events in the UI
+    function renderEvents(events, type) {
+        let html = '';
+        const recentEvents = events.slice(-8).reverse();
+        
+        if (recentEvents.length === 0) {
+            html = '<div class="text-center text-muted py-4">No events detected</div>';
+        } else {
+            recentEvents.forEach(event => {
+                let eventClass = '';
+                let icon = '';
+                
+                if (type === "FILE") {
+                    eventClass = 'event-file';
+                    icon = event.event === 'created' ? 'fa-plus' : 
+                          event.event === 'modified' ? 'fa-edit' : 'fa-trash';
+                } else if (type === "NETWORK") {
+                    eventClass = 'event-network';
+                    icon = 'fa-globe';
+                } else {
+                    eventClass = 'event-process';
+                    icon = 'fa-microchip';
+                }
+                
+                html += `
+                    <div class="event-item ${eventClass}">
+                        <div class="d-flex justify-content-between align-items-center">
+                            <div><i class="fas ${icon} me-2"></i> 
+                                ${type === "FILE" ? event.event + ': ' + (event.file || '').split('/').pop() : ''}
+                                ${type === "NETWORK" ? 'PID: ' + (event.pid || 'N/A') + ' → ' + (event.remote || 'N/A') : ''}
+                                ${type === "PROCESS" ? 'PID: ' + (event.pid || 'N/A') + ' - ' + (event.name || 'Unknown') : ''}
+                            </div>
+                        </div>
+                        <div class="event-time">${event.timestamp || 'Unknown time'}</div>
+                    </div>
+                `;
+            });
+        }
+        
+        return html;
+    }
+
+    // Update dashboard with data from orchestrator
+    function updateDashboard() {
+        $.getJSON("/events_data", function(data) {
+            // Update connection status
+            $('#statusIndicator').removeClass('status-offline').addClass('status-online');
+            $('#connectionStatus').text('Connected');
+            
+            // Update counters
+            const fileCount = data.files ? data.files.length : 0;
+            const networkCount = data.networks ? data.networks.length : 0;
+            const processCount = data.processes ? data.processes.length : 0;
+            
+            $('#fileCount').text(fileCount);
+            $('#networkCount').text(networkCount);
+            $('#processCount').text(processCount);
+            $('#alertCount').text(Math.floor(fileCount / 3 + networkCount / 2 + processCount / 2));
+            
+            // Update badges
+            $('#fileBadge').text(fileCount);
+            $('#networkBadge').text(networkCount);
+            $('#processBadge').text(processCount);
+            
+            // Update event lists
+            $('#file-events').html(renderEvents(data.files || [], "FILE"));
+            $('#network-events').html(renderEvents(data.networks || [], "NETWORK"));
+            $('#process-events').html(renderEvents(data.processes || [], "PROCESS"));
+            
+            // Update activity chart
+            const now = new Date().toLocaleTimeString();
+            eventHistory.timestamps.push(now);
+            eventHistory.fileCounts.push(fileCount);
+            eventHistory.networkCounts.push(networkCount);
+            eventHistory.processCounts.push(processCount);
+            
+            // Keep only last 10 data points
+            if (eventHistory.timestamps.length > 10) {
+                eventHistory.timestamps.shift();
+                eventHistory.fileCounts.shift();
+                eventHistory.networkCounts.shift();
+                eventHistory.processCounts.shift();
+            }
+            
+            activityChart.data.labels = eventHistory.timestamps;
+            activityChart.data.datasets[0].data = eventHistory.fileCounts;
+            activityChart.data.datasets[1].data = eventHistory.networkCounts;
+            activityChart.data.datasets[2].data = eventHistory.processCounts;
+            activityChart.update();
+            
+            // Update last updated time
+            $('#lastUpdated').text('Last updated: ' + new Date().toLocaleTimeString());
+        }).fail(function() {
+            console.error("Failed to fetch events data");
+            $('#statusIndicator').removeClass('status-online').addClass('status-offline');
+            $('#connectionStatus').text('Disconnected');
+            $('#lastUpdated').text('Error updating data');
+        });
+    }
+
+    // Action functions
+    function killProcess() {
+        const pid = $('#pidInput').val();
+        if (pid) {
+            $.post('/manual_kill', { pid: pid })
+                .done(function() {
+                    showToast('Success', 'Process ' + pid + ' termination requested', 'success');
+                    $('#pidInput').val('');
+                })
+                .fail(function() {
+                    showToast('Error', 'Failed to kill process ' + pid, 'error');
+                });
+        } else {
+            showToast('Warning', 'Please enter a Process ID', 'warning');
+        }
+    }
+    
+    function blockIP() {
+        const ip = $('#ipInput').val();
+        if (ip) {
+            // For simplicity, using port 80 - you might want to add port input
+            $.post('/manual_block', { ip: ip, port: 80 })
+                .done(function() {
+                    showToast('Success', 'IP ' + ip + ' blocking requested', 'success');
+                    $('#ipInput').val('');
+                })
+                .fail(function() {
+                    showToast('Error', 'Failed to block IP ' + ip, 'error');
+                });
+        } else {
+            showToast('Warning', 'Please enter an IP address', 'warning');
+        }
+    }
+
+    // Auto-refresh every 3 seconds
+    setInterval(updateDashboard, 3000);
+    $(document).ready(function() {
+        updateDashboard();
+    });
+    </script>
+</body>
+</html>
