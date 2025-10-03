@@ -1,0 +1,9 @@
+[
+  {
+    "type": "NETWORK",
+    "pid": 9988,
+    "local": "10.20.25.247:52168",
+    "remote": "8.8.8.8",
+    "remote_port": 443,
+    "status": "ESTABLISHED",
+    "timestamp": 

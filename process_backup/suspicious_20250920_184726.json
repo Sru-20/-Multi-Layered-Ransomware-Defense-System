@@ -1,0 +1,268 @@
+[
+  {
+    "pid": 0,
+    "name": "System Idle Process",
+    "cpu": 0.0,
+    "mem": 5.110615438198222e-05,
+    "timestamp": "2025-09-20 18:47:26"
+  },
+  {
+    "pid": 2820,
+    "name": "python.exe",
+    "cpu": 0.0,
+    "mem": 0.255837408836203,
+    "timestamp": "2025-09-20 18:47:26"
+  },
+  {
+    "pid": 5760,
+    "name": "Code.exe",
+    "cpu": 0.0,
+    "mem": 2.225059749482742,
+    "timestamp": "2025-09-20 18:47:26"
+  },
+  {
+    "pid": 6076,
+    "name": "Code.exe",
+    "cpu": 0.0,
+    "mem": 0.804896378439029,
+    "timestamp": "2025-09-20 18:47:26"
+  },
+  {
+    "pid": 6620,
+    "name": "msedgewebview2.exe",
+    "cpu": 0.0,
+    "mem": 0.03135362571334609,
+    "timestamp": "2025-09-20 18:47:26"
+  },
+  {
+    "pid": 7180,
+    "name": "LenovoVantage-(GenericMessagingAddin).exe",
+    "cpu": 0.0,
+    "mem": 0.03935173887412631,
+    "timestamp": "2025-09-20 18:47:26"
+  },
+  {
+    "pid": 7304,
+    "name": "msedgewebview2.exe",
+    "cpu": 0.0,
+    "mem": 0.7267295153117872,
+    "timestamp": "2025-09-20 18:47:26"
+  },
+  {
+    "pid": 7312,
+    "name": "msedgewebview2.exe",
+    "cpu": 0.0,
+    "mem": 0.011779968585046902,
+    "timestamp": "2025-09-20 18:47:26"
+  },
+  {
+    "pid": 7492,
+    "name": "msedge.exe",
+    "cpu": 0.0,
+    "mem": 0.9606679369953108,
+    "timestamp": "2025-09-20 18:47:26"
+  },
+  {
+    "pid": 7576,
+    "name": "msedgewebview2.exe",
+    "cpu": 0.0,
+    "mem": 0.13177721907394116,
+    "timestamp": "2025-09-20 18:47:26"
+  },
+  {
+    "pid": 7848,
+    "name": "msedge.exe",
+    "cpu": 0.0,
+    "mem": 1.190441207096703,
+    "timestamp": "2025-09-20 18:47:26"
+  },
+  {
+    "pid": 8800,
+    "name": "msedgewebview2.exe",
+    "cpu": 0.0,
+    "mem": 0.014948550156729799,
+    "timestamp": "2025-09-20 18:47:26"
+  },
+  {
+    "pid": 8904,
+    "name": "SystemSettings.exe",
+    "cpu": 0.0,
+    "mem": 0.02276779177717308,
+    "timestamp": "2025-09-20 18:47:26"
+  },
+  {
+    "pid": 8992,
+    "name": "explorer.exe",
+    "cpu": 0.0,
+    "mem": 1.7162468764557268,
+    "timestamp": "2025-09-20 18:47:26"
+  },
+  {
+    "pid": 9288,
+    "name": "SenaryAudioApp.exe",
+    "cpu": 0.0,
+    "mem": 0.42448771829674437,
+    "timestamp": "2025-09-20 18:47:26"
+  },
+  {
+    "pid": 9792,
+    "name": "Code.exe",
+    "cpu": 0.0,
+    "mem": 1.247117932306321,
+    "timestamp": "2025-09-20 18:47:26"
+  },
+  {
+    "pid": 9952,
+    "name": "msedgewebview2.exe",
+    "cpu": 0.0,
+    "mem": 0.6511179599036444,
+    "timestamp": "2025-09-20 18:47:26"
+  },
+  {
+    "pid": 9988,
+    "name": "msedge.exe",
+    "cpu": 0.0,
+    "mem": 0.2933748792297689,
+    "timestamp": "2025-09-20 18:47:26"
+  },
+  {
+    "pid": 10052,
+    "name": "Code.exe",
+    "cpu": 0.0,
+    "mem": 0.6416377682657868,
+    "timestamp": "2025-09-20 18:47:26"
+  },
+  {
+    "pid": 10600,
+    "name": "SearchHost.exe",
+    "cpu": 0.0,
+    "mem": 0.7937552367837568,
+    "timestamp": "2025-09-20 18:47:26"
+  },
+  {
+    "pid": 10624,
+    "name": "StartMenuExperienceHost.exe",
+    "cpu": 0.0,
+    "mem": 0.8224257893920488,
+    "timestamp": "2025-09-20 18:47:26"
+  },
+  {
+    "pid": 10748,
+    "name": "WidgetBoard.exe",
+    "cpu": 0.0,
+    "mem": 0.6591671792188066,
+    "timestamp": "2025-09-20 18:47:26"
+  },
+  {
+    "pid": 11520,
+    "name": "PhoneExperienceHost.exe",
+    "cpu": 0.0,
+    "mem": 1.0503081317813074,
+    "timestamp": "2025-09-20 18:47:26"
+  },
+  {
+    "pid": 12480,
+    "name": "msedgewebview2.exe",
+    "cpu": 0.0,
+    "mem": 0.24960245800160116,
+    "timestamp": "2025-09-20 18:47:26"
+  },
+  {
+    "pid": 12716,
+    "name": "msedgewebview2.exe",
+    "cpu": 0.0,
+    "mem": 0.12211815589574651,
+    "timestamp": "2025-09-20 18:47:26"
+  },
+  {
+    "pid": 12752,
+    "name": "LockApp.exe",
+    "cpu": 0.0,
+    "mem": 0.7279560630169548,
+    "timestamp": "2025-09-20 18:47:26"
+  },
+  {
+    "pid": 13220,
+    "name": "msedgewebview2.exe",
+    "cpu": 0.0,
+    "mem": 0.48734828818658243,
+    "timestamp": "2025-09-20 18:47:26"
+  },
+  {
+    "pid": 14092,
+    "name": "Code.exe",
+    "cpu": 0.0,
+    "mem": 2.773709869850512,
+    "timestamp": "2025-09-20 18:47:26"
+  },
+  {
+    "pid": 14844,
+    "name": "msedgewebview2.exe",
+    "cpu": 0.0,
+    "mem": 0.9401999221653268,
+    "timestamp": "2025-09-20 18:47:26"
+  },
+  {
+    "pid": 14952,
+    "name": "msedgewebview2.exe",
+    "cpu": 0.0,
+    "mem": 0.23447503630453442,
+    "timestamp": "2025-09-20 18:47:26"
+  },
+  {
+    "pid": 15376,
+    "name": "msedgewebview2.exe",
+    "cpu": 0.0,
+    "mem": 0.06945326380511384,
+    "timestamp": "2025-09-20 18:47:26"
+  },
+  {
+    "pid": 15696,
+    "name": "msedge.exe",
+    "cpu": 0.0,
+    "mem": 0.1298607382846168,
+    "timestamp": "2025-09-20 18:47:26"
+  },
+  {
+    "pid": 15888,
+    "name": "CrossDeviceService.exe",
+    "cpu": 0.0,
+    "mem": 0.44955528702110664,
+    "timestamp": "2025-09-20 18:47:26"
+  },
+  {
+    "pid": 16336,
+    "name": "powershell.exe",
+    "cpu": 0.0,
+    "mem": 0.2858622745356176,
+    "timestamp": "2025-09-20 18:47:26"
+  },
+  {
+    "pid": 16380,
+    "name": "WebViewHost.exe",
+    "cpu": 0.0,
+    "mem": 0.7693520480663604,
+    "timestamp": "2025-09-20 18:47:26"
+  },
+  {
+    "pid": 16624,
+    "name": "msedgewebview2.exe",
+    "cpu": 0.0,
+    "mem": 0.2629922704496805,
+    "timestamp": "2025-09-20 18:47:26"
+  },
+  {
+    "pid": 16636,
+    "name": "msedgewebview2.exe",
+    "cpu": 0.0,
+    "mem": 0.01908814866167036,
+    "timestamp": "2025-09-20 18:47:26"
+  },
+  {
+    "pid": 16976,
+    "name": "python.exe",
+    "cpu": 0.0,
+    "mem": 0.025297546419081197,
+    "timestamp": "2025-09-20 18:47:26"
+  }
+]
